@@ -1,0 +1,17 @@
+{
+  "title": "Ladder vs perforated cable tray: which one does your project need?",
+  "slug": "ladder-vs-perforated-cable-tray",
+  "date": "2026-11-26",
+  "updated": "2026-11-26",
+  "summary": "A quick guide from our Bengaluru factory on when to use ladder cable trays and when perforated trays are the better choice.",
+  "body": "Choosing the right cable tray at the design stage saves money and rework on site. Here is how our engineers explain the difference.\n\n## Ladder cable tray\n- Two side rails joined by rungs at 300 mm centres\n- Best for heavy power cables and long spans\n- Excellent ventilation, so cables run cooler\n\n## Perforated cable tray\n- Solid base with ventilation slots\n- Best for lighter control, data and instrumentation cables\n- Continuous support and easy cable-tie points, with covers available\n\nMany projects use both: **ladder for power, perforated for data**, often on the same strut trapeze.\n\nSee the full specifications on our official website: [ladder cable tray](https://www.fixotechcabletrays.in/products/ladder-cable-tray/61) and [perforated cable tray](https://www.fixotechcabletrays.in/products/perforated-cable-tray/59).",
+  "images": [
+    { "src": "/uploads/seed-ladder.webp", "alt": "Fixotech ladder cable tray" },
+    { "src": "/uploads/seed-perforated.webp", "alt": "Fixotech perforated cable tray" }
+  ],
+  "links": [{ "label": "Contact Fixotech for a quote", "url": "https://www.fixotechcabletrays.in/" }],
+  "tags": ["ladder cable tray", "perforated cable tray", "cable tray manufacturer Bangalore"],
+  "product": "ladder-cable-tray",
+  "location": "Bengaluru, Karnataka",
+  "draft": false
+}

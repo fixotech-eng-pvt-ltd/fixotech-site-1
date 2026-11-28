@@ -1,0 +1,26 @@
+{
+  "title": "test",
+  "slug": "test",
+  "date": "2026-11-28",
+  "updated": "2026-11-28",
+  "summary": "hello",
+  "body": "hell rest",
+  "images": [
+    {
+      "src": "/uploads/test-mx0ko31b-0.jpg",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "label": "",
+      "url": "fixotech.in"
+    }
+  ],
+  "tags": [
+    "ladder"
+  ],
+  "product": "ladder-cable-tray",
+  "location": "benga",
+  "draft": false
+}

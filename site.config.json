@@ -1,0 +1,49 @@
+{
+  "siteUrl": "https://www.your-domain.com",
+  "siteName": "Fixotech Cable Tray Systems",
+  "tagline": "Cable tray manufacturer in Bengaluru",
+  "locale": "en_IN",
+  "lang": "en-IN",
+  "googleAnalyticsId": "",
+  "googleTagManagerId": "",
+  "googleSiteVerification": "",
+  "bingSiteVerification": "",
+  "company": {
+    "legalName": "Fixotech Engineering Systems Pvt. Ltd.",
+    "brand": "Fixotech",
+    "mainSite": "https://www.fixotechcabletrays.in/",
+    "otherSite": "https://www.fixotech.in/",
+    "email": "sales@fixotech.in",
+    "phones": [
+      "+91 93437 63233",
+      "+91 96320 60011",
+      "+91 93419 60055"
+    ],
+    "whatsapp": "919341960055",
+    "foundingNote": "ISO 9001:2015 certified manufacturer",
+    "address": {
+      "street": "No. 4 & 5, J.P.R. Building, Gurunanjudaiah Industrial Area, Abbigere, Chikkabanavara",
+      "locality": "Bengaluru",
+      "region": "Karnataka",
+      "regionCode": "IN-KA",
+      "postalCode": "560090",
+      "country": "IN"
+    },
+    "geo": {
+      "lat": 13.0731854,
+      "lng": 77.5308304
+    },
+    "branch": {
+      "name": "Kerala office",
+      "street": "Ground Floor, Nakshathra Building, No. 63/2411 A, Karithala Road",
+      "locality": "Kochi",
+      "region": "Kerala",
+      "postalCode": "682018",
+      "phones": [
+        "+91 96320 60011",
+        "+91 93419 60055"
+      ]
+    },
+    "hours": "Mo-Sa 09:00-17:30"
+  }
+}

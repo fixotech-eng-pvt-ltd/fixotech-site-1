@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin · Fixotech updates</title>
+<style>
+:root{--navy:#1F3B73;--red:#C6211E;--ink:#0F1522;--mut:#5B6476;--line:#E3E8F0;--paper:#F4F6FA}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);font-size:15px}
+header{background:var(--navy);color:#fff;display:flex;align-items:center;gap:16px;padding:12px 24px}
+header img{height:34px;background:#fff;border-radius:6px;padding:4px 8px}header b{font-size:16px}header .sp{margin-left:auto}
+button,.btn{font:inherit;border:0;border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;background:var(--red);color:#fff;text-decoration:none;display:inline-block}
+button.sec{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}button.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+button.del{background:#fff;color:var(--red);box-shadow:inset 0 0 0 1.5px var(--red)}
+button:disabled{opacity:.5;cursor:wait}
+main{max-width:1100px;margin:24px auto;padding:0 20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:18px}
+#login{max-width:380px;margin:80px auto}
+label{display:block;font-weight:600;margin:12px 0 6px}
+input,textarea,select{width:100%;font:inherit;padding:10px 12px;border:1px solid #cfd6e0;border-radius:10px;background:#fff}
+textarea{min-height:220px;line-height:1.5}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px}
+.hint{font-size:13px;color:var(--mut);margin-top:4px}.cnt.bad{color:var(--red);font-weight:700}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+td img{width:64px;height:44px;object-fit:cover;border-radius:6px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--paper);margin-right:4px}.tag.draft{background:#fff3cd}
+.imgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-top:10px}
+.im{border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--paper)}.im img{width:100%;height:110px;object-fit:cover;border-radius:6px}
+.im input{margin-top:6px;font-size:13px;padding:6px 8px}.im .acts{display:flex;justify-content:space-between;margin-top:6px}.im .acts button{padding:4px 10px;font-size:12px}
+.links .lk{display:grid;grid-template-columns:1fr 2fr auto;gap:8px;margin-bottom:8px}
+.msg{padding:12px 16px;border-radius:10px;margin-bottom:16px;display:none}.msg.ok{display:block;background:#e7f6ec;color:#17643a}.msg.err{display:block;background:#fdecec;color:#9b1c1c}
+.serp{border:1px solid var(--line);border-radius:10px;padding:14px;background:#fff;margin-top:8px}.serp .u{color:#1a7f37;font-size:13px}.serp .t{color:#1a0dab;font-size:19px;margin:2px 0}.serp .d{color:#4d5156;font-size:14px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.mode{font-size:13px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.15)}
+@media(max-width:720px){.row,.row3,.links .lk{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><img src="/img/logo.png" alt="Fixotech"><b>Updates admin</b><span class="mode" id="mode"></span><span class="sp"></span><a class="btn" href="/" target="_blank" style="background:#fff;color:var(--navy)">View site</a><button class="ghost" id="logout" hidden>Log out</button></header>
+<main>
+  <div class="msg" id="msg"></div>
+
+  <section class="card" id="login" hidden>
+    <h2>Admin login</h2>
+    <form id="loginForm"><label>Username</label><input name="username" autocomplete="username" required>
+      <label>Password</label><input name="password" type="password" autocomplete="current-password" required>
+      <p><button>Log in</button></p></form>
+  </section>
+
+  <section id="list" hidden>
+    <div class="top"><h2>Posts &amp; updates</h2><button id="newBtn">+ New update</button></div>
+    <div class="card"><table><thead><tr><th></th><th>Title</th><th>Date</th><th>Tags</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+
+  <section id="editor" hidden>
+    <div class="top"><h2 id="edTitle">New update</h2><div><button class="sec" id="cancel">Back to list</button></div></div>
+    <form id="postForm" class="card">
+      <label>Title <span class="hint cnt" id="cTitle"></span></label><input name="title" required maxlength="140" placeholder="e.g. 450 m of HDG ladder cable tray delivered to a Bengaluru data centre">
+      <div class="row3">
+        <div><label>Web address (slug)</label><input name="slug" placeholder="auto from title"><div class="hint" id="slugHint"></div></div>
+        <div><label>Date</label><input name="date" type="date"></div>
+        <div><label>Location</label><input name="location" placeholder="e.g. Bengaluru, Karnataka"></div>
+      </div>
+      <label>Summary for Google <span class="hint cnt" id="cSum"></span></label><input name="summary" maxlength="200" placeholder="One or two sentences. Best under 160 characters.">
+      <div class="serp"><div class="u" id="sUrl"></div><div class="t" id="sTitle"></div><div class="d" id="sDesc"></div></div>
+      <label>Text</label><textarea name="body" placeholder="Write the update here.&#10;&#10;Leave a blank line between paragraphs.&#10;## Subheading&#10;- bullet point&#10;**bold text**&#10;[link text](https://www.fixotechcabletrays.in/)"></textarea>
+      <div class="hint">Formatting: blank line = new paragraph · <code>## </code> subheading · <code>- </code> bullet · <code>**bold**</code> · <code>[text](https://link)</code></div>
+      <label>Photos</label><input type="file" id="files" accept="image/*" multiple><div class="hint">Photos are resized automatically. The first photo is the cover. Add a short description to each photo: it helps Google Images.</div>
+      <div class="imgs" id="imgs"></div>
+      <label>Links</label><div class="links" id="links"></div><button type="button" class="sec" id="addLink">+ Add link</button>
+      <div class="row">
+        <div><label>Tags / keywords (comma separated)</label><input name="tags" placeholder="ladder cable tray, Bengaluru, data centre"></div>
+        <div><label>Related product</label><select name="product" id="product"><option value="">None</option></select></div>
+      </div>
+      <label style="display:flex;gap:8px;align-items:center;font-weight:500"><input type="checkbox" name="draft" style="width:auto"> Save as draft (not published)</label>
+      <p style="display:flex;gap:10px;margin-top:20px"><button id="saveBtn">Publish</button><button type="button" class="del" id="delBtn" hidden>Delete</button></p>
+    </form>
+  </section>
+</main>
+<script>
+const PRODUCTS=[];
+const $=s=>document.querySelector(s), show=id=>['login','list','editor'].forEach(x=>$('#'+x).hidden=x!==id);
+const msg=(t,ok=true)=>{const m=$('#msg');m.textContent=t;m.className='msg '+(ok?'ok':'err');window.scrollTo(0,0);if(ok)setTimeout(()=>m.className='msg',6000)};
+const api=async(u,o={})=>{const r=await fetch(u,{credentials:'same-origin',headers:{'Content-Type':'application/json'},...o});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||r.statusText);return j};
+const slugify=s=>String(s).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g,'').trim().replace(/[\s_]+/g,'-').replace(/-+/g,'-').slice(0,80);
+let posts=[],editing=null,images=[],MODE='';
+fetch('/admin/products.json').then(r=>r.json()).then(l=>l.forEach(([v,n])=>$('#product').insertAdjacentHTML('beforeend',`<option value="${v}">${n}</option>`)));
+async function boot(){const s=await api('/api/session');MODE=s.mode;$('#mode').textContent=s.mode==='github'?'Live: publishes to site':s.mode==='setup'?'Not connected':'Local preview mode';if(s.mode==='setup')msg(s.message||'Publishing is not connected yet.',false);if(s.authed){$('#logout').hidden=false;loadList()}else show('login')}
+$('#loginForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);try{await api('/api/login',{method:'POST',body:JSON.stringify(Object.fromEntries(f))});$('#logout').hidden=false;loadList()}catch(err){msg(err.message,false)}};
+$('#logout').onclick=async()=>{await api('/api/logout',{method:'POST'});$('#logout').hidden=true;show('login')};
+async function loadList(){show('list');try{const r=await api('/api/posts');posts=r.posts;if(posts==null){if(r.message)msg(r.message,false);posts=await fetch('/admin/posts.json',{cache:'no-store'}).then(x=>x.ok?x.json():[]).catch(()=>[])}}catch(e){if(/log in/i.test(e.message))return show('login');msg(e.message,false);posts=await fetch('/admin/posts.json',{cache:'no-store'}).then(x=>x.ok?x.json():[]).catch(()=>[])}
+  $('#rows').innerHTML=posts.length?posts.map((p,i)=>`<tr><td>${p.images?.[0]?`<img src="${p.images[0].src}" alt="">`:''}</td><td><b>${esc(p.title)}</b>${p.draft?' <span class="tag draft">draft</span>':''}<div class="hint">/updates/${p.slug}/</div></td><td>${p.date}</td><td>${(p.tags||[]).slice(0,3).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</td><td style="text-align:right;white-space:nowrap"><a class="btn" style="background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy);padding:6px 12px" href="/updates/${p.slug}/" target="_blank">View</a> <button class="sec" style="padding:6px 12px" onclick="edit(${i})">Edit</button></td></tr>`).join(''):'<tr><td colspan="5">No updates yet. Click “New update”.</td></tr>'}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function openEditor(p){editing=p||null;const f=$('#postForm');f.reset();$('#edTitle').textContent=p?'Edit update':'New update';$('#delBtn').hidden=!p;$('#saveBtn').textContent=p?'Save changes':'Publish';
+  f.title.value=p?.title||'';f.slug.value=p?.slug||'';f.date.value=p?.date||new Date().toISOString().slice(0,10);f.location.value=p?.location||'';f.summary.value=p?.summary||'';f.body.value=p?.body||'';f.tags.value=(p?.tags||[]).join(', ');f.product.value=p?.product||'';f.draft.checked=!!p?.draft;
+  images=(p?.images||[]).map(x=>({...x}));$('#links').innerHTML='';(p?.links||[]).forEach(addLink);renderImgs();preview();show('editor')}
+window.edit=i=>openEditor(posts[i]);
+$('#newBtn').onclick=()=>openEditor(null);$('#cancel').onclick=loadList;
+function addLink(l={}){const d=document.createElement('div');d.className='lk';d.innerHTML=`<input placeholder="Link text" value="${esc(l.label||'')}"><input placeholder="https://www.fixotechcabletrays.in/..." value="${esc(l.url||'')}"><button type="button" class="del">✕</button>`;d.querySelector('button').onclick=()=>d.remove();$('#links').appendChild(d)}
+$('#addLink').onclick=()=>addLink();
+function renderImgs(){$('#imgs').innerHTML=images.map((im,i)=>`<div class="im"><img src="${im.data||im.src}" alt=""><input placeholder="Describe the photo" value="${esc(im.alt||'')}" oninput="images[${i}].alt=this.value"><div class="acts"><button type="button" class="sec" onclick="mv(${i},-1)">◀</button>${i===0?'<span class="hint">Cover</span>':''}<button type="button" class="del" onclick="rm(${i})">Remove</button><button type="button" class="sec" onclick="mv(${i},1)">▶</button></div></div>`).join('')}
+window.rm=i=>{images.splice(i,1);renderImgs()};window.mv=(i,d)=>{const j=i+d;if(j<0||j>=images.length)return;[images[i],images[j]]=[images[j],images[i]];renderImgs()};
+$('#files').onchange=async e=>{for(const file of e.target.files){if(images.length>=8){msg('Maximum 8 photos per update',false);break}try{images.push({data:await shrink(file),alt:''})}catch{msg(`Could not read ${file.name}. Use a JPG, PNG or WebP photo.`,false)}}e.target.value='';renderImgs()};
+function shrink(file){return new Promise((ok,no)=>{const img=new Image();img.onload=()=>{const k=Math.min(1,1600/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.82))};img.onerror=no;img.src=URL.createObjectURL(file)})}
+function preview(){const f=$('#postForm'),t=f.title.value,s=f.summary.value,slug=f.slug.value?slugify(f.slug.value):slugify(t);
+  $('#cTitle').textContent=`${t.length}/60`;$('#cTitle').classList.toggle('bad',t.length>60);$('#cSum').textContent=`${s.length}/160`;$('#cSum').classList.toggle('bad',s.length>160);
+  $('#slugHint').textContent=slug?`/updates/${slug}/`:'';$('#sUrl').textContent=location.host+`/updates/${slug}/`;$('#sTitle').textContent=(t||'Your title')+' | Fixotech';$('#sDesc').textContent=s||f.body.value.slice(0,155)||'Your summary appears here in Google results.'}
+['input','change'].forEach(ev=>$('#postForm').addEventListener(ev,e=>{if(['title','summary','slug','body'].includes(e.target.name))preview()}));
+$('#postForm').onsubmit=async e=>{e.preventDefault();const f=e.target,b=$('#saveBtn');b.disabled=true;b.textContent='Saving…';
+  const data={title:f.title.value,slug:f.slug.value||'',originalSlug:editing?.slug,date:f.date.value,location:f.location.value,summary:f.summary.value,body:f.body.value,tags:f.tags.value.split(',').map(s=>s.trim()).filter(Boolean),product:f.product.value||null,draft:f.draft.checked,images,links:[...document.querySelectorAll('#links .lk')].map(d=>({label:d.children[0].value,url:d.children[1].value})).filter(l=>l.url)};
+  try{const r=await api('/api/posts',{method:'POST',body:JSON.stringify(data)});msg(r.mode==='github'?`Saved “${r.post.title}”. The site rebuilds automatically and the update goes live in about a minute.`:`Saved “${r.post.title}”. Site rebuilt locally.`);loadList()}catch(err){msg(err.message,false)}finally{b.disabled=false;b.textContent=editing?'Save changes':'Publish'}};
+$('#delBtn').onclick=async()=>{if(!editing||!confirm(`Delete “${editing.title}”? This removes it from the website.`))return;try{await api('/api/posts?slug='+encodeURIComponent(editing.slug),{method:'DELETE'});msg('Deleted.');loadList()}catch(e){msg(e.message,false)}};
+boot();
+</script>
+</body>
+</html>
