@@ -5,6 +5,8 @@
 
 [build.environment]
   NODE_VERSION = "20"
+  # No PHP on Netlify: updates are read from the Google Sheet in the browser (assets/updates-live.js)
+  TARGET = "netlify"
 
 [functions]
   directory = "netlify/functions"

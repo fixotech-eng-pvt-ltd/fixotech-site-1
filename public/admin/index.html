@@ -65,7 +65,7 @@ td img{width:64px;height:44px;object-fit:cover;border-radius:6px}
       <div class="serp"><div class="u" id="sUrl"></div><div class="t" id="sTitle"></div><div class="d" id="sDesc"></div></div>
       <label>Text</label><textarea name="body" placeholder="Write the update here.&#10;&#10;Leave a blank line between paragraphs.&#10;## Subheading&#10;- bullet point&#10;**bold text**&#10;[link text](https://www.fixotechcabletrays.in/)"></textarea>
       <div class="hint">Formatting: blank line = new paragraph · <code>## </code> subheading · <code>- </code> bullet · <code>**bold**</code> · <code>[text](https://link)</code></div>
-      <label>Photos</label><input type="file" id="files" accept="image/*" multiple><div class="hint">Photos are resized automatically. The first photo is the cover. Add a short description to each photo: it helps Google Images.</div>
+      <label>Photos</label><input type="file" id="files" accept="image/*" multiple><div class="hint">Photos are resized, credited “© Fixotech” and stored in your Google Drive. The first photo is the cover. Add a short description to each photo: it helps Google Images.</div>
       <div class="imgs" id="imgs"></div>
       <label>Links</label><div class="links" id="links"></div><button type="button" class="sec" id="addLink">+ Add link</button>
       <div class="row">
@@ -78,19 +78,34 @@ td img{width:64px;height:44px;object-fit:cover;border-radius:6px}
   </section>
 </main>
 <script>
-const PRODUCTS=[];
+/* Fixotech updates admin: posts are stored in a Google Sheet through a Google Apps Script web app.
+   The address of that web app comes from /admin/config.json (site.config.json → "updatesApi"). */
 const $=s=>document.querySelector(s), show=id=>['login','list','editor'].forEach(x=>$('#'+x).hidden=x!==id);
-const msg=(t,ok=true)=>{const m=$('#msg');m.textContent=t;m.className='msg '+(ok?'ok':'err');window.scrollTo(0,0);if(ok)setTimeout(()=>m.className='msg',6000)};
-const api=async(u,o={})=>{const r=await fetch(u,{credentials:'same-origin',headers:{'Content-Type':'application/json'},...o});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||r.statusText);return j};
-const slugify=s=>String(s).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g,'').trim().replace(/[\s_]+/g,'-').replace(/-+/g,'-').slice(0,80);
-let posts=[],editing=null,images=[],MODE='';
-fetch('/admin/products.json').then(r=>r.json()).then(l=>l.forEach(([v,n])=>$('#product').insertAdjacentHTML('beforeend',`<option value="${v}">${n}</option>`)));
-async function boot(){const s=await api('/api/session');MODE=s.mode;$('#mode').textContent=s.mode==='github'?'Live: publishes to site':s.mode==='setup'?'Not connected':'Local preview mode';if(s.mode==='setup')msg(s.message||'Publishing is not connected yet.',false);if(s.authed){$('#logout').hidden=false;loadList()}else show('login')}
-$('#loginForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);try{await api('/api/login',{method:'POST',body:JSON.stringify(Object.fromEntries(f))});$('#logout').hidden=false;loadList()}catch(err){msg(err.message,false)}};
-$('#logout').onclick=async()=>{await api('/api/logout',{method:'POST'});$('#logout').hidden=true;show('login')};
-async function loadList(){show('list');try{const r=await api('/api/posts');posts=r.posts;if(posts==null){if(r.message)msg(r.message,false);posts=await fetch('/admin/posts.json',{cache:'no-store'}).then(x=>x.ok?x.json():[]).catch(()=>[])}}catch(e){if(/log in/i.test(e.message))return show('login');msg(e.message,false);posts=await fetch('/admin/posts.json',{cache:'no-store'}).then(x=>x.ok?x.json():[]).catch(()=>[])}
-  $('#rows').innerHTML=posts.length?posts.map((p,i)=>`<tr><td>${p.images?.[0]?`<img src="${p.images[0].src}" alt="">`:''}</td><td><b>${esc(p.title)}</b>${p.draft?' <span class="tag draft">draft</span>':''}<div class="hint">/updates/${p.slug}/</div></td><td>${p.date}</td><td>${(p.tags||[]).slice(0,3).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</td><td style="text-align:right;white-space:nowrap"><a class="btn" style="background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy);padding:6px 12px" href="/updates/${p.slug}/" target="_blank">View</a> <button class="sec" style="padding:6px 12px" onclick="edit(${i})">Edit</button></td></tr>`).join(''):'<tr><td colspan="5">No updates yet. Click “New update”.</td></tr>'}
+const msg=(t,ok=true,html=false)=>{const m=$('#msg');m[html?'innerHTML':'textContent']=t;m.className='msg '+(ok?'ok':'err');window.scrollTo(0,0);if(ok)setTimeout(()=>m.className='msg',9000)};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const slugify=s=>String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\s-]/g,'').trim().replace(/[\s_]+/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'').slice(0,80);
+const imgUrl=(im,w=400)=>im.data||(im.id?`${IMG}${im.id}=w${w}`:im.src);
+let IMG='https://lh3.googleusercontent.com/d/',API='',posts=[],editing=null,images=[];
+const tok={get(){try{const t=JSON.parse(sessionStorage.getItem('fx_tok')||'null');return t&&t.exp>Date.now()?t.token:null}catch{return null}},set(t,exp){sessionStorage.setItem('fx_tok',JSON.stringify({token:t,exp}))},clear(){sessionStorage.removeItem('fx_tok')}};
+async function call(action,payload={}){
+  if(!API)throw new Error('Publishing is not connected yet. Add the Google Apps Script address to site.config.json ("updatesApi") and rebuild. See sheets-backend/SETUP.md.');
+  let r;try{r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action,token:tok.get(),...payload})})}catch(e){throw new Error('Could not reach Google. Check your internet connection and try again.')}
+  const j=await r.json().catch(()=>({ok:false,error:'Unexpected reply from Google ('+r.status+').'}));
+  if(j.auth===false){tok.clear();show('login');throw new Error(j.error||'Please log in again.')}
+  if(!j.ok)throw new Error(j.error||'Something went wrong.');return j}
+const refreshSite=()=>fetch('/api/refresh.php',{method:'POST'}).catch(()=>{});
+fetch('/admin/products.json').then(r=>r.json()).then(l=>l.forEach(([v,n])=>$('#product').insertAdjacentHTML('beforeend',`<option value="${v}">${esc(n)}</option>`))).catch(()=>{});
+async function boot(){
+  try{const c=await fetch('/admin/config.json',{cache:'no-store'}).then(r=>r.json());API=c.api||'';IMG=c.img||IMG}catch{API=''}
+  $('#mode').textContent=API?'Google Sheet connected':'Not connected';
+  if(!API){msg('Publishing is not connected yet. Follow sheets-backend/SETUP.md, put the Apps Script address in site.config.json ("updatesApi") and rebuild.',false);return show('login')}
+  if(tok.get()){$('#logout').hidden=false;loadList()}else show('login')}
+$('#loginForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),b=e.target.querySelector('button');b.disabled=true;
+  try{const r=await call('login',{user:f.get('username'),pass:f.get('password')});tok.set(r.token,r.exp);e.target.reset();$('#logout').hidden=false;loadList()}catch(err){msg(err.message,false)}finally{b.disabled=false}};
+$('#logout').onclick=()=>{tok.clear();$('#logout').hidden=true;show('login')};
+async function loadList(){show('list');$('#rows').innerHTML='<tr><td colspan="5">Loading from Google Sheet…</td></tr>';
+  try{posts=(await call('list')).posts||[]}catch(e){posts=[];if(!$('#list').hidden)msg(e.message,false)}
+  $('#rows').innerHTML=posts.length?posts.map((p,i)=>`<tr><td>${p.images?.[0]?`<img src="${esc(imgUrl(p.images[0],160))}" alt="">`:''}</td><td><b>${esc(p.title)}</b>${p.draft?' <span class="tag draft">draft</span>':''}<div class="hint">/updates/${esc(p.slug)}/</div></td><td>${esc(p.date)}</td><td>${(p.tags||[]).slice(0,3).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</td><td style="text-align:right;white-space:nowrap">${p.draft?'':`<a class="btn" style="background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy);padding:6px 12px" href="/updates/${esc(p.slug)}/" target="_blank" rel="noopener">View</a> `}<button class="sec" style="padding:6px 12px" onclick="edit(${i})">Edit</button></td></tr>`).join(''):'<tr><td colspan="5">No updates yet. Click “New update”.</td></tr>'}
 function openEditor(p){editing=p||null;const f=$('#postForm');f.reset();$('#edTitle').textContent=p?'Edit update':'New update';$('#delBtn').hidden=!p;$('#saveBtn').textContent=p?'Save changes':'Publish';
   f.title.value=p?.title||'';f.slug.value=p?.slug||'';f.date.value=p?.date||new Date().toISOString().slice(0,10);f.location.value=p?.location||'';f.summary.value=p?.summary||'';f.body.value=p?.body||'';f.tags.value=(p?.tags||[]).join(', ');f.product.value=p?.product||'';f.draft.checked=!!p?.draft;
   images=(p?.images||[]).map(x=>({...x}));$('#links').innerHTML='';(p?.links||[]).forEach(addLink);renderImgs();preview();show('editor')}
@@ -98,18 +113,23 @@ window.edit=i=>openEditor(posts[i]);
 $('#newBtn').onclick=()=>openEditor(null);$('#cancel').onclick=loadList;
 function addLink(l={}){const d=document.createElement('div');d.className='lk';d.innerHTML=`<input placeholder="Link text" value="${esc(l.label||'')}"><input placeholder="https://www.fixotechcabletrays.in/..." value="${esc(l.url||'')}"><button type="button" class="del">✕</button>`;d.querySelector('button').onclick=()=>d.remove();$('#links').appendChild(d)}
 $('#addLink').onclick=()=>addLink();
-function renderImgs(){$('#imgs').innerHTML=images.map((im,i)=>`<div class="im"><img src="${im.data||im.src}" alt=""><input placeholder="Describe the photo" value="${esc(im.alt||'')}" oninput="images[${i}].alt=this.value"><div class="acts"><button type="button" class="sec" onclick="mv(${i},-1)">◀</button>${i===0?'<span class="hint">Cover</span>':''}<button type="button" class="del" onclick="rm(${i})">Remove</button><button type="button" class="sec" onclick="mv(${i},1)">▶</button></div></div>`).join('')}
+function renderImgs(){$('#imgs').innerHTML=images.map((im,i)=>`<div class="im"><img src="${esc(imgUrl(im))}" alt=""><input placeholder="Describe the photo (for Google)" value="${esc(im.alt||'')}" oninput="images[${i}].alt=this.value"><div class="acts"><button type="button" class="sec" onclick="mv(${i},-1)">◀</button>${i===0?'<span class="hint">Cover</span>':''}<button type="button" class="del" onclick="rm(${i})">Remove</button><button type="button" class="sec" onclick="mv(${i},1)">▶</button></div></div>`).join('')}
 window.rm=i=>{images.splice(i,1);renderImgs()};window.mv=(i,d)=>{const j=i+d;if(j<0||j>=images.length)return;[images[i],images[j]]=[images[j],images[i]];renderImgs()};
-$('#files').onchange=async e=>{for(const file of e.target.files){if(images.length>=8){msg('Maximum 8 photos per update',false);break}try{images.push({data:await shrink(file),alt:''})}catch{msg(`Could not read ${file.name}. Use a JPG, PNG or WebP photo.`,false)}}e.target.value='';renderImgs()};
-function shrink(file){return new Promise((ok,no)=>{const img=new Image();img.onload=()=>{const k=Math.min(1,1600/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.82))};img.onerror=no;img.src=URL.createObjectURL(file)})}
+$('#files').onchange=async e=>{for(const file of e.target.files){if(images.length>=8){msg('Maximum 8 photos per update',false);break}try{images.push({...await shrink(file),alt:''})}catch{msg(`Could not read ${file.name}. Use a JPG, PNG or WebP photo.`,false)}}e.target.value='';renderImgs()};
+/* resize to 1600px, add the © Fixotech credit, compress to JPEG */
+function shrink(file){return new Promise((ok,no)=>{const img=new Image();img.onload=()=>{const k=Math.min(1,1600/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);const x=c.getContext('2d');x.drawImage(img,0,0,c.width,c.height);
+  const fs=Math.max(14,Math.round(c.width/55));x.font=`700 ${fs}px system-ui,Arial,sans-serif`;x.textAlign='right';x.textBaseline='bottom';x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=fs/3;x.fillStyle='rgba(255,255,255,.85)';x.fillText('© Fixotech',c.width-fs*.8,c.height-fs*.6);
+  URL.revokeObjectURL(img.src);ok({data:c.toDataURL('image/jpeg',.8),w:c.width,h:c.height})};img.onerror=no;img.src=URL.createObjectURL(file)})}
 function preview(){const f=$('#postForm'),t=f.title.value,s=f.summary.value,slug=f.slug.value?slugify(f.slug.value):slugify(t);
   $('#cTitle').textContent=`${t.length}/60`;$('#cTitle').classList.toggle('bad',t.length>60);$('#cSum').textContent=`${s.length}/160`;$('#cSum').classList.toggle('bad',s.length>160);
-  $('#slugHint').textContent=slug?`/updates/${slug}/`:'';$('#sUrl').textContent=location.host+`/updates/${slug}/`;$('#sTitle').textContent=(t||'Your title')+' | Fixotech';$('#sDesc').textContent=s||f.body.value.slice(0,155)||'Your summary appears here in Google results.'}
+  $('#slugHint').textContent=slug?`/updates/${slug}/`:'';$('#sUrl').textContent=location.host+`/updates/${slug}/`;$('#sTitle').textContent=(t||'Your title')+' | Fixotech';$('#sDesc').textContent=s||f.body.value.replace(/[#*\[\]]/g,'').slice(0,155)||'Your summary appears here in Google results.'}
 ['input','change'].forEach(ev=>$('#postForm').addEventListener(ev,e=>{if(['title','summary','slug','body'].includes(e.target.name))preview()}));
-$('#postForm').onsubmit=async e=>{e.preventDefault();const f=e.target,b=$('#saveBtn');b.disabled=true;b.textContent='Saving…';
-  const data={title:f.title.value,slug:f.slug.value||'',originalSlug:editing?.slug,date:f.date.value,location:f.location.value,summary:f.summary.value,body:f.body.value,tags:f.tags.value.split(',').map(s=>s.trim()).filter(Boolean),product:f.product.value||null,draft:f.draft.checked,images,links:[...document.querySelectorAll('#links .lk')].map(d=>({label:d.children[0].value,url:d.children[1].value})).filter(l=>l.url)};
-  try{const r=await api('/api/posts',{method:'POST',body:JSON.stringify(data)});msg(r.mode==='github'?`Saved “${r.post.title}”. The site rebuilds automatically and the update goes live in about a minute.`:`Saved “${r.post.title}”. Site rebuilt locally.`);loadList()}catch(err){msg(err.message,false)}finally{b.disabled=false;b.textContent=editing?'Save changes':'Publish'}};
-$('#delBtn').onclick=async()=>{if(!editing||!confirm(`Delete “${editing.title}”? This removes it from the website.`))return;try{await api('/api/posts?slug='+encodeURIComponent(editing.slug),{method:'DELETE'});msg('Deleted.');loadList()}catch(e){msg(e.message,false)}};
+$('#postForm').onsubmit=async e=>{e.preventDefault();const f=e.target,b=$('#saveBtn');b.disabled=true;b.textContent=images.some(i=>i.data)?'Uploading photos…':'Saving…';
+  const data={title:f.title.value.trim(),slug:slugify(f.slug.value||f.title.value),date:f.date.value,location:f.location.value,summary:f.summary.value,body:f.body.value,tags:f.tags.value.split(',').map(s=>s.trim()).filter(Boolean),product:f.product.value||null,draft:f.draft.checked,images,links:[...document.querySelectorAll('#links .lk')].map(d=>({label:d.children[0].value,url:d.children[1].value})).filter(l=>l.url)};
+  try{const r=await call('save',{post:data,originalSlug:editing?.slug||''});await refreshSite();
+    msg(r.post.draft?`Saved “${esc(r.post.title)}” as a draft. It is not on the website yet.`:`Published “${esc(r.post.title)}”. It is live now: <a href="/updates/${esc(r.post.slug)}/" target="_blank" rel="noopener">/updates/${esc(r.post.slug)}/</a>`,true,true);loadList()}
+  catch(err){msg(err.message,false)}finally{b.disabled=false;b.textContent=editing?'Save changes':'Publish'}};
+$('#delBtn').onclick=async()=>{if(!editing||!confirm(`Delete “${editing.title}”? This removes it from the website.`))return;try{await call('delete',{slug:editing.slug});await refreshSite();msg('Deleted.');loadList()}catch(e){msg(e.message,false)}};
 boot();
 </script>
 </body>

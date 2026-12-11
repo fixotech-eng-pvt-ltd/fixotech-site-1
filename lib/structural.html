@@ -1,0 +1,2001 @@
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<div id="fx">
+
+  <!-- ============ 01–05 · SCROLL STORY (pinned 3D stage) ============ -->
+  <section class="fx-story" id="fx-story">
+    <div class="fx-stage" id="fx-stage">
+      <div class="fx-stage-grid" aria-hidden="true"></div>
+      <div class="fx-ghost" id="fx-ghost" aria-hidden="true"></div>
+      <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+      <header class="fx-nav">
+        <a class="fx-logo" href="#fx-story">
+          <img src="/img/logo.png" alt="Fixotech">
+          <span>Structural Supports</span>
+        </a>
+        <nav>
+          <a class="fx-pill" href="mailto:sales@fixotech.in"><i></i>Start a project</a>
+          <a class="fx-pill fx-pill--dark" href="tel:+919343763233">Call us</a>
+        </nav>
+      </header>
+
+      <!-- Hero -->
+      <div class="fx-hero" id="fx-hero">
+        <h1 class="fx-hero-h">
+          <span class="l1"><span>Engineered</span></span>
+          <span class="l2"><span>to hold.</span></span>
+        </h1>
+        <div class="fx-hero-side">
+          <p>Strut channels, clamps, brackets and hangers — modular support systems for MEP services, data centers and solar farms.</p>
+          <a class="fx-btn-o" href="#fx-products">See the products <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="fx-hero-spec">Fixotech · Structural Supports<br>Uni strut 41 × 41 × 2 mm<br>MS · GI · ZAM</div>
+        <div class="fx-scroll-hint"><i></i>Scroll to assemble</div>
+      </div>
+
+      <!-- Story panels -->
+      <div class="fx-panel" data-a=".20" data-b=".36">
+        <div class="fx-label">01 — Foundation</div>
+        <h2 class="fx-h"><span>Anchored</span><em>before it rises.</em></h2>
+        <p>Base plates bolt the system to the slab, then the uprights go up — square, plumb and ready to carry load.</p>
+        <div class="fx-meter"><small>Bolts set</small><b><span id="fx-c-bolts">0</span><i>/8</i></b></div>
+      </div>
+
+      <div class="fx-panel" data-a=".36" data-b=".52">
+        <div class="fx-label">02 — The channel</div>
+        <h2 class="fx-h"><span>41 × 41 × 2 mm.</span><em>One profile, endless frames.</em></h2>
+        <p>The uni strut channel is the backbone of every Fixotech system — slotted, modular and bolted together on site with brackets and cleats.</p>
+        <div class="fx-meter"><small>Joints locked</small><b><span id="fx-c-joints">0</span><i>/8</i></b></div>
+      </div>
+
+      <div class="fx-panel" data-a=".52" data-b=".68">
+        <div class="fx-label">03 — Hanging systems</div>
+        <h2 class="fx-h"><span>Hung, clamped,</span><em>locked in place.</em></h2>
+        <p>Beam clamps grip the steel, threaded rods carry the load down, and trapeze channels hold pipes, trays and conduits overhead.</p>
+        <div class="fx-flow" id="fx-flow">
+          <span>Beam clamp</span><i></i><span>Threaded rod</span><i></i><span>Channel</span><i></i><span>Pipe clamp</span>
+        </div>
+      </div>
+
+      <div class="fx-panel" data-a=".68" data-b=".82">
+        <div class="fx-label">04 — Finishes</div>
+        <h2 class="fx-h"><span>Three finishes.</span><em>One standard.</em></h2>
+        <p>Pick the protection the site needs — every part in the range is made to the same dimensions, whatever the coating.</p>
+        <div class="fx-finishes" id="fx-finishes">
+          <div data-f="MS"><b>MS</b><small>Mild steel</small></div>
+          <div data-f="ZAM"><b>ZAM</b><small>Zinc–alu–magnesium</small></div>
+          <div data-f="GI"><b>GI</b><small>Galvanised iron</small></div>
+        </div>
+      </div>
+
+      <div class="fx-panel fx-panel--end" data-a=".84" data-b="1">
+        <div class="fx-label">05 — Applications</div>
+        <h2 class="fx-h"><span>The backbone</span><em>of what's next.</em></h2>
+        <p>From data centers to solar farms, Fixotech supports carry the services modern infrastructure runs on.</p>
+        <div class="fx-row">
+          <a class="fx-btn" href="mailto:sales@fixotech.in">Start a project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="fx-btn-o" href="#fx-products">See the products</a>
+        </div>
+      </div>
+
+      <div class="fx-dots" id="fx-dots" aria-hidden="true">
+        <span data-p="0"></span><span data-p=".2"></span><span data-p=".36"></span><span data-p=".52"></span><span data-p=".68"></span><span data-p=".86"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 · MANIFESTO + BLUEPRINTS ============ -->
+  <section class="fx-dark" id="fx-manifesto">
+    <div class="fx-stripe" aria-hidden="true"></div>
+    <div class="fx-wrap fx-manifesto">
+      <div class="fx-label fx-label--light">06 — What we believe</div>
+      <p class="fx-words" id="fx-words">We don't just supply parts. We engineer the foundation of modern industry.</p>
+    </div>
+
+    <div class="fx-wrap fx-figs">
+      <figure class="fx-fig" data-r>
+        <svg viewBox="0 0 300 270" class="fx-draw">
+          <path pathLength="1" d="M106 40 L68 40 L68 204 L232 204 L232 40 L194 40 L194 68 L202 68 L202 48 L224 48 L224 196 L76 196 L76 48 L98 48 L98 68 L106 68 Z"/>
+          <path pathLength="1" class="thin" d="M68 226 L232 226 M68 220 L68 232 M232 220 L232 232"/>
+          <path pathLength="1" class="thin" d="M256 40 L256 204 M250 40 L262 40 M250 204 L262 204"/>
+          <path pathLength="1" class="thin" d="M224 120 L280 150"/>
+          <text x="150" y="246">41</text>
+          <text x="270" y="126">41</text>
+          <text x="236" y="166" class="sm">t = 2</text>
+          <text x="150" y="30" class="sm">22 OPENING</text>
+        </svg>
+        <figcaption>Fig. 01 — Uni strut channel · 41 × 41 × 2 mm · MS / GI / ZAM</figcaption>
+      </figure>
+
+      <figure class="fx-fig fx-fig--wn" data-r>
+        <svg viewBox="0 0 300 270" class="fx-draw">
+          <path pathLength="1" d="M106 40 L68 40 L68 204 L232 204 L232 40 L194 40 L194 68 L202 68 L202 48 L224 48 L224 196 L76 196 L76 48 L98 48 L98 68 L106 68 Z"/>
+          <g class="wn wn-nut">
+            <path class="body" d="M84 72 H216 V94 H84 Z"/>
+            <path class="teeth" d="M88 72 l4 -5 l4 5 l4 -5 l4 5 l4 -5 l4 5 M172 72 l4 -5 l4 5 l4 -5 l4 5 l4 -5 l4 5"/>
+            <path class="thread" d="M144 72 V94 M156 72 V94"/>
+            <path class="wing" d="M84 84 L68 64 M216 84 L232 64"/>
+          </g>
+          <g class="wn wn-bolt">
+            <path class="plate" d="M64 28 H236 V40 H64 Z"/>
+            <path class="head" d="M134 10 H166 V28 H134 Z"/>
+            <path class="shank" d="M144 40 V100 H156 V40 M144 52 L156 48 M144 62 L156 58 M144 72 L156 68 M144 82 L156 78 M144 92 L156 88"/>
+            <path class="turn" d="M176 14 a14 9 0 1 1 -2 -6 M176 4 l0 6 l-6 0"/>
+          </g>
+          <text x="58" y="236" class="sm st s1">1 · INSERT</text>
+          <text x="150" y="236" class="sm st s2">2 · TWIST 90°</text>
+          <text x="244" y="236" class="sm st s3">3 · BOLT &amp; LOCK</text>
+        </svg>
+        <figcaption>Fig. 02 — Wing nut in a 41 strut: drop in, twist, lock</figcaption>
+      </figure>
+      <figure class="fx-fig" data-r>
+        <svg viewBox="0 0 300 270" class="fx-draw">
+          <path pathLength="1" d="M40 30 L260 30 M40 42 L260 42 M150 30 L150 42"/>
+          <path pathLength="1" class="acc" d="M86 42 L86 54 L110 54 L110 42 M190 42 L190 54 L214 54 L214 42"/>
+          <path pathLength="1" d="M98 54 L98 196 M202 54 L202 196"/>
+          <path pathLength="1" d="M70 180 L230 180 L230 196 L70 196 Z"/>
+          <path pathLength="1" class="acc" d="M92 196 L104 196 M196 196 L208 196"/>
+          <circle pathLength="1" cx="130" cy="164" r="16"/>
+          <circle pathLength="1" cx="174" cy="168" r="12"/>
+          <path pathLength="1" class="thin" d="M214 50 L262 72 M202 120 L262 120 M230 188 L262 214 M130 148 L80 110"/>
+          <text x="264" y="76" class="sm l">BEAM CLAMP</text>
+          <text x="264" y="124" class="sm l">THREADED ROD</text>
+          <text x="264" y="218" class="sm l">CHANNEL</text>
+          <text x="76" y="104" class="sm r">PIPE CLAMP</text>
+        </svg>
+        <figcaption>Fig. 03 — Trapeze hanger, annotated</figcaption>
+      </figure>
+    </div>
+
+    <div class="fx-wrap fx-rot-row">
+      <div class="fx-rot" data-r>
+        <svg viewBox="0 0 100 100" class="fx-rot-text">
+          <path id="fxBrandPath" d="M 50, 50 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" fill="none"></path>
+          <text><textPath href="#fxBrandPath" xlink:href="#fxBrandPath">FIXOTECH ENGINEERING SYSTEMS • FIXOTECH ENGINEERING SYSTEMS • </textPath></text>
+        </svg>
+        <a href="mailto:sales@fixotech.in" class="fx-rot-cta" aria-label="Email Fixotech"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 · VALUES ============ -->
+  <section class="fx-light" id="fx-values">
+    <div class="fx-wrap">
+      <div class="fx-head">
+        <div>
+          <div class="fx-label" data-r>07 — Who we are</div>
+          <h2 class="fx-h fx-h--xl" data-r><span>We build solutions</span><em>that fit your projects.</em></h2>
+        </div>
+        <p class="fx-lede" data-r>Today <b>and</b> tomorrow — four principles behind every bracket, clamp and channel we make.</p>
+      </div>
+      <div class="fx-pillars" data-stagger>
+        <article class="fx-pillar t1" data-r data-tilt>
+          <div class="fx-card-top"><span>01 / 04</span><em>Trust</em></div>
+          <div class="fx-icon"><svg viewBox="0 0 48 48"><path d="M12 25l8 8 16-18"/></svg></div>
+          <h3>Reliability</h3>
+          <p>Delivering on promises with quality and safety, building trust into every blueprint.</p>
+        </article>
+        <article class="fx-pillar t2" data-r data-tilt>
+          <div class="fx-card-top"><span>02 / 04</span><em>Ideas</em></div>
+          <div class="fx-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="7"/><path d="M24 8v6M24 34v6M8 24h6M34 24h6M12.7 12.7l4.2 4.2M31.1 31.1l4.2 4.2M12.7 35.3l4.2-4.2M31.1 16.9l4.2-4.2"/></svg></div>
+          <h3>Engineering</h3>
+          <p>Using emerging tech and creativity to deliver efficient engineering solutions.</p>
+        </article>
+        <article class="fx-pillar t3" data-r data-tilt>
+          <div class="fx-card-top"><span>03 / 04</span><em>Partners</em></div>
+          <div class="fx-icon"><svg viewBox="0 0 48 48"><path d="M24 7l14 5v11c0 9-6 15-14 18-8-3-14-9-14-18V12z"/></svg></div>
+          <h3>Synergy</h3>
+          <p>Achieving shared success through collective genius and aligning goals with partners.</p>
+        </article>
+        <article class="fx-pillar t4" data-r data-tilt>
+          <div class="fx-card-top"><span>04 / 04</span><em>Standards</em></div>
+          <div class="fx-icon"><svg viewBox="0 0 48 48"><path d="M24 7l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z"/></svg></div>
+          <h3>Excellence</h3>
+          <p>Pursuing the highest standards of safety and performance in every engineering detail.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 08 · PRODUCTS ============ -->
+  <section class="fx-grey" id="fx-products">
+    <div class="fx-wrap">
+      <div class="fx-head">
+        <div>
+          <div class="fx-label" data-r>08 — Products</div>
+          <h2 class="fx-h fx-h--xl" data-r><span>16 parts.</span><em>One system.</em></h2>
+        </div>
+        <div class="fx-filters" data-r role="group" aria-label="Filter products">
+          <button class="on" data-filter="all">All<i>16</i></button>
+          <button data-filter="channels">Channels &amp; tubes<i>2</i></button>
+          <button data-filter="plates">Plates &amp; brackets<i>6</i></button>
+          <button data-filter="clamps">Clamps &amp; straps<i>5</i></button>
+          <button data-filter="hangers">Hangers &amp; rods<i>3</i></button>
+        </div>
+      </div>
+
+      <div class="fx-products" id="fx-grid" data-stagger>
+        <article class="fx-prod" id="fx-p-1" data-cat="plates" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/base-plate-strut.webp" alt="Base plate for uni strut channel"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Base plate for uni strut channel</h4><p>Plates &amp; brackets</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Base%20plate%20for%20uni%20strut%20channel" aria-label="Enquire about Base plate for uni strut channel"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-2" data-cat="channels" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/strut-channel.webp" alt="Uni strut channel"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Uni strut channel</h4><p>41 × 41 × 2 mm · MS, GI, ZAM</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Uni%20strut%20channel" aria-label="Enquire about Uni strut channel"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-3" data-cat="channels" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/square-tube.webp" alt="Square tube"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Square tube</h4><p>40 mm to 150 mm sizes</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Square%20tube" aria-label="Enquire about Square tube"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-4" data-cat="plates" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/d-bracket-3d.webp" alt="3D bracket"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>3D bracket</h4><p>Plates &amp; brackets</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%203D%20bracket" aria-label="Enquire about 3D bracket"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-5" data-cat="clamps" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/sprinkler-clamp.webp" alt="Sprinkler clamp"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Sprinkler clamp</h4><p>Clamps &amp; straps</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Sprinkler%20clamp" aria-label="Enquire about Sprinkler clamp"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-6" data-cat="clamps" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/split-clamp.webp" alt="Split clamps"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Split clamps</h4><p>Clamps &amp; straps</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Split%20clamps" aria-label="Enquire about Split clamps"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-7" data-cat="plates" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/base-plate-square-tube.webp" alt="Base plate for square tube"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Base plate for square tube</h4><p>Plates &amp; brackets</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Base%20plate%20for%20square%20tube" aria-label="Enquire about Base plate for square tube"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-8" data-cat="plates" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/vertical-wall-bracket.webp" alt="Vertical / wall bracket"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Vertical / wall bracket</h4><p>Plates &amp; brackets</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Vertical%20/%20wall%20bracket" aria-label="Enquire about Vertical / wall bracket"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-9" data-cat="clamps" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/riser-clamp.webp" alt="Riser clamp"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Riser clamp</h4><p>Clamps &amp; straps</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Riser%20clamp" aria-label="Enquire about Riser clamp"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-10" data-cat="clamps" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/u-strap.webp" alt="U strap"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>U strap</h4><p>Clamps &amp; straps</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20U%20strap" aria-label="Enquire about U strap"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-11" data-cat="plates" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/l-cleat.webp" alt="L cleat"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>L cleat</h4><p>Plates &amp; brackets</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20L%20cleat" aria-label="Enquire about L cleat"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-12" data-cat="clamps" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/purlin-clamp.webp" alt="Purlin clamp"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Purlin clamp</h4><p>Clamps &amp; straps</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Purlin%20clamp" aria-label="Enquire about Purlin clamp"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-13" data-cat="hangers" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/beam-clamp-hanger.webp" alt="Beam clamp hanger"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Beam clamp hanger</h4><p>Hangers &amp; rods</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Beam%20clamp%20hanger" aria-label="Enquire about Beam clamp hanger"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-14" data-cat="plates" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/cantilever-arm.webp" alt="Cantilever arm"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Cantilever arm</h4><p>Plates &amp; brackets</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Cantilever%20arm" aria-label="Enquire about Cantilever arm"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-15" data-cat="hangers" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/channel-beam-clamp.webp" alt="Channel beam clamp"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Channel beam clamp</h4><p>Hangers &amp; rods</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Channel%20beam%20clamp" aria-label="Enquire about Channel beam clamp"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+        <article class="fx-prod" id="fx-p-16" data-cat="hangers" data-r>
+          <div class="fx-prod-img"><img loading="lazy" src="/img/c/threaded-rod.webp" alt="Threaded rod"><img class="wm" src="/img/logo.png" alt=""></div>
+          <div class="fx-prod-meta">
+            <div><h4>Threaded rod</h4><p>Hangers &amp; rods</p></div>
+            <a class="fx-prod-go" href="mailto:sales@fixotech.in?subject=Enquiry%3A%20Threaded%20rod" aria-label="Enquire about Threaded rod"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 09 · CONFIGURATOR ============ -->
+  <section class="fx-config" id="fx-config">
+    <div class="fx-wrap">
+      <div class="fx-label fx-label--light" data-r>09 — Plan a run</div>
+      <h2 class="fx-h fx-h--xl fx-h--light" data-r><span>Sketch a support run.</span><em>We'll count the parts.</em></h2>
+
+      <div class="fx-cfg">
+        <div class="fx-cfg-view" data-r>
+          <canvas id="fx-cfg-canvas" aria-label="3D preview of the support run"></canvas>
+          <div class="fx-cfg-tag">Live · drag to turn</div>
+          <div class="fx-cfg-chip" id="fx-cfg-chip">Ceiling-hung</div>
+          <div class="fx-cfg-foot" id="fx-cfg-foot"></div>
+        </div>
+
+        <div class="fx-cfg-ctrl" data-r>
+          <div class="fx-ctl">
+            <div class="fx-ctl-h"><span>01 · Run length</span><b><span id="cfg-len-v">18</span><i>m</i></b></div>
+            <input type="range" id="cfg-len" min="3" max="60" step="1" value="18" aria-label="Run length in metres">
+            <div class="fx-ctl-s"><span>3 m</span><span>30 m</span><span>60 m</span></div>
+          </div>
+          <div class="fx-ctl">
+            <div class="fx-ctl-h"><span>02 · Support spacing</span><b><span id="cfg-sp-v">1.5</span><i>m</i></b></div>
+            <input type="range" id="cfg-sp" min="1" max="3" step="0.25" value="1.5" aria-label="Support spacing in metres">
+            <div class="fx-ctl-s"><span>1 m</span><span>2 m</span><span>3 m</span></div>
+          </div>
+          <div class="fx-ctl fx-ctl--split">
+            <div>
+              <div class="fx-ctl-h"><span>03 · Tiers</span></div>
+              <div class="fx-seg" id="cfg-tiers"><button data-v="1">1</button><button data-v="2" class="on">2</button><button data-v="3">3</button></div>
+            </div>
+            <div>
+              <div class="fx-ctl-h"><span>05 · Finish</span><b id="cfg-fin-v">GI</b></div>
+              <div class="fx-swatches" id="cfg-fin">
+                <button data-v="MS" title="Mild steel"><i class="s-ms"></i>MS</button>
+                <button data-v="GI" class="on" title="Galvanised iron"><i class="s-gi"></i>GI</button>
+                <button data-v="ZAM" title="Zinc–aluminium–magnesium"><i class="s-zam"></i>ZAM</button>
+              </div>
+            </div>
+          </div>
+          <div class="fx-ctl">
+            <div class="fx-ctl-h"><span>04 · Mounting</span></div>
+            <div class="fx-mounts" id="cfg-mount">
+              <button data-v="ceiling" class="on"><svg viewBox="0 0 40 40"><path d="M4 6h32M12 6v24M28 6v24M8 24h24"/></svg>Ceiling-hung<small>Beam clamp + rod</small></button>
+              <button data-v="floor"><svg viewBox="0 0 40 40"><path d="M4 34h32M12 34V8M28 34V8M8 16h24M8 24h24"/></svg>Floor-standing<small>Upright + base plate</small></button>
+            </div>
+          </div>
+
+          <div class="fx-bom">
+            <div class="fx-bom-h"><span>Indicative bill of materials</span><span id="cfg-fin-name">Galvanised iron</span></div>
+            <div class="fx-bom-g">
+              <div><small>Supports</small><b id="bom-sup">13</b></div>
+              <div><small>Strut channel</small><b><span id="bom-ch">26</span><i>m</i></b></div>
+              <div><small>Cable tray</small><b><span id="bom-tray">18</span><i>m</i></b></div>
+              <div><small id="bom-a-l">Threaded rods</small><b id="bom-a">26</b></div>
+              <div><small id="bom-b-l">Beam clamps</small><b id="bom-b">26</b></div>
+              <div><small>Pipe clamps</small><b id="bom-pc">39</b></div>
+            </div>
+            <a class="fx-btn" id="cfg-cta" href="mailto:sales@fixotech.in">Request a quote <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <p class="fx-note">Estimate only — final design and loads are confirmed by Fixotech engineers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10 · PRECISION / STANDARDS ============ -->
+  <section class="fx-precision">
+    <div class="fx-dotsbg" aria-hidden="true"></div>
+    <div class="fx-wrap fx-precision-in">
+      <div class="fx-tagpill" data-r>Global engineering standards</div>
+      <h2 class="fx-h fx-h--xl fx-h--light fx-center" data-r><span>Advancing infrastructure</span><em>through precision.</em></h2>
+      <p class="fx-lede fx-lede--light fx-center" data-r>We don't just supply parts; we engineer the foundation of modern industry.</p>
+      <div class="fx-stats" data-stagger>
+        <div data-r><small>Products in range</small><b data-to="16">0</b></div>
+        <div data-r><small>Strut profile</small><b><span data-to="41">0</span><i>mm</i></b></div>
+        <div data-r><small>Finishes</small><b data-to="3">0</b></div>
+        <div data-r><small>Max square tube</small><b><span data-to="150">0</span><i>mm</i></b></div>
+      </div>
+    </div>
+    <div class="fx-marquee" aria-hidden="true">
+      <div class="fx-marquee-in">
+        <span>Modular systems</span><span>Certified quality</span><span>Data centers</span><span>Solar farms</span><span>MEP supports</span><span>Fire sprinkler hangers</span><span>Cable management</span>
+        <span>Modular systems</span><span>Certified quality</span><span>Data centers</span><span>Solar farms</span><span>MEP supports</span><span>Fire sprinkler hangers</span><span>Cable management</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11 · APPLICATIONS ============ -->
+  <section class="fx-light" id="fx-apps">
+    <div class="fx-wrap">
+      <div class="fx-head">
+        <div>
+          <div class="fx-label" data-r>11 — Applications</div>
+          <h2 class="fx-h fx-h--xl" data-r><span>Find the part</span><em>for the job.</em></h2>
+        </div>
+        <p class="fx-lede" data-r>Pick a site, then tap a marker to see which Fixotech part does the work there.</p>
+      </div>
+
+      <div class="fx-apps">
+        <div class="fx-apps-list" role="tablist" data-r>
+          <button class="fx-app on" type="button" role="tab" aria-selected="true"><span class="n">01</span><span class="t"><b>Data centers</b><small>Overhead trapezes, cable trays and cantilever arms.</small></span><span class="chips"></span></button>
+          <button class="fx-app" type="button" role="tab" aria-selected="false"><span class="n">02</span><span class="t"><b>Solar farms</b><small>Ground-mount frames in square tube and strut.</small></span><span class="chips"></span></button>
+          <button class="fx-app" type="button" role="tab" aria-selected="false"><span class="n">03</span><span class="t"><b>Fire sprinkler</b><small>Hangers and clamps that keep the red line level.</small></span><span class="chips"></span></button>
+          <button class="fx-app" type="button" role="tab" aria-selected="false"><span class="n">04</span><span class="t"><b>MEP &amp; HVAC</b><small>Wall brackets, pipe clamps and duct supports.</small></span><span class="chips"></span></button>
+        </div>
+        <div class="fx-apps-stage" data-r>
+          <canvas id="fx-app-canvas" aria-label="3D view of the selected application"></canvas>
+          <div class="fx-app-tag">Live 3D · drag to turn</div>
+          <div class="fx-hots">
+            <div class="fx-hotset on"><button class="fx-hot" type="button" data-pid="13"></button><button class="fx-hot" type="button" data-pid="16"></button><button class="fx-hot" type="button" data-pid="2"></button><button class="fx-hot" type="button" data-pid="14"></button></div>
+            <div class="fx-hotset"><button class="fx-hot" type="button" data-pid="7"></button><button class="fx-hot" type="button" data-pid="3"></button><button class="fx-hot" type="button" data-pid="12"></button><button class="fx-hot" type="button" data-pid="11"></button></div>
+            <div class="fx-hotset"><button class="fx-hot" type="button" data-pid="13"></button><button class="fx-hot" type="button" data-pid="16"></button><button class="fx-hot" type="button" data-pid="5"></button><button class="fx-hot" type="button" data-pid="9"></button></div>
+            <div class="fx-hotset"><button class="fx-hot" type="button" data-pid="8"></button><button class="fx-hot" type="button" data-pid="6"></button><button class="fx-hot" type="button" data-pid="10"></button><button class="fx-hot" type="button" data-pid="15"></button></div>
+          </div>
+          <div class="fx-tip" id="fx-tip"><img alt=""><div><b></b><small></small><button type="button">See in products →</button></div></div>
+        </div>
+      </div>
+
+      <div class="fx-traits" data-stagger>
+        <div data-r><span class="fx-ico"><svg viewBox="0 0 32 30" stroke="#2E4A88" stroke-width=".6" stroke-linejoin="round"><path d="M16 2l6 3.5-6 3.5-6-3.5z" fill="#fff"/><path d="M10 5.5l6 3.5v7l-6-3.5z" fill="rgba(255,255,255,.62)"/><path d="M22 5.5l-6 3.5v7l6-3.5z" fill="rgba(255,255,255,.32)"/><path d="M10 5.5l6 3.5-6 3.5-6-3.5z" fill="#fff"/><path d="M4 9.0l6 3.5v7l-6-3.5z" fill="rgba(255,255,255,.62)"/><path d="M16 9.0l-6 3.5v7l6-3.5z" fill="rgba(255,255,255,.32)"/><path d="M22 5.5l6 3.5-6 3.5-6-3.5z" fill="#fff"/><path d="M16 9.0l6 3.5v7l-6-3.5z" fill="rgba(255,255,255,.62)"/><path d="M28 9.0l-6 3.5v7l6-3.5z" fill="rgba(255,255,255,.32)"/><path d="M16 9l6 3.5-6 3.5-6-3.5z" fill="#ff6a66"/><path d="M10 12.5l6 3.5v7l-6-3.5z" fill="rgba(255,255,255,.62)"/><path d="M22 12.5l-6 3.5v7l6-3.5z" fill="rgba(255,255,255,.32)"/></svg></span><div><b>Modular Systems</b><span>Interchangeable components designed for high-speed assembly.</span></div></div>
+        <div data-r><span class="fx-ico"><svg viewBox="0 0 32 32"><path d="M11 18l-3.2 10 5-1.8 3.2 3.8 1.6-8.5z" fill="rgba(255,255,255,.5)"/><path d="M21 18l3.2 10-5-1.8-3.2 3.8-1.6-8.5z" fill="rgba(255,255,255,.5)"/><circle cx="16" cy="13" r="9.5" fill="#fff"/><circle cx="16" cy="13" r="7" fill="none" stroke="#2E4A88" stroke-width=".8" stroke-dasharray="1.4 1.2"/><path d="M12.4 13.2l2.6 2.6 4.8-5" fill="none" stroke="#C6211E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Certified Quality</b><span>Our manufacturing processes align with ISO standards.</span></div></div>
+        <div data-r><span class="fx-ico"><svg viewBox="0 0 32 32"><path d="M5.6 6.4l4.2 2.6M26.4 7.4l-3 1.6M26.6 24.6l-2.8-1.7" stroke="#fff" stroke-width=".9" stroke-dasharray="1.6 1.4"/><path d="M16 3l8 4.5-8 4.5-8-4.5z" fill="#fff"/><path d="M8 7.5l8 4.5v15l-8-4.5z" fill="rgba(255,255,255,.62)"/><path d="M24 7.5l-8 4.5v15l8-4.5z" fill="rgba(255,255,255,.3)"/><path d="M9.6 12.2l4.8 2.7M9.6 15.8l4.8 2.7M9.6 19.4l4.8 2.7" stroke="#2E4A88" stroke-width="1" stroke-linecap="round"/><circle cx="18.6" cy="15.6" r="1" fill="#ff6a66"/><circle cx="18.6" cy="19.2" r="1" fill="#7CF0B2"/><circle cx="18.6" cy="22.8" r="1" fill="#ff6a66"/><circle cx="4.4" cy="5.6" r="1.8" fill="#fff"/><circle cx="27.8" cy="6.6" r="1.8" fill="#fff"/><circle cx="27.8" cy="25.4" r="1.8" fill="#ff6a66"/></svg></span><div><b>Smart Infrastructure</b><span>Supporting the backbone of data centers and solar farms.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 12 · CONTACT ============ -->
+  <section class="fx-contact2" id="fx-contact">
+    <div class="fx-wrap">
+      <div class="fx-contact-top">
+        <div>
+          <div class="fx-label" data-r>12 — Contact</div>
+          <h2 class="fx-h fx-h--mega" data-r><span>Reach out</span><em>to us.</em></h2>
+        </div>
+        <p data-r>Have a specific project requirement? Our engineering team is ready to assist you with a technical deep-dive.</p>
+      </div>
+      <a class="fx-line" href="tel:+919343763233" data-r><small>Call a specialist</small><b>+91 93437 63233</b><span class="arr"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      <a class="fx-line" href="mailto:sales@fixotech.in" data-r><small>Send an email</small><b>sales@fixotech.in</b><span class="arr"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      <footer class="fx-foot2">
+        <img src="/img/logo.png" alt="Fixotech">
+        <span>© Fixotech Engineering Systems</span>
+        <span>Strut channels · Clamps · Brackets · Hangers</span>
+      </footer>
+    </div>
+  </section>
+</div>
+
+<style>
+#fx{
+  --navy:#2E4A88; --navy2:#3D63C9; --red:#C6211E; --ink:#0F1522; --paper:#F3F5F9; --paper2:#E8ECF3;
+  --night:#0A1022; --night2:#111A33; --muted:#5B6476; --line:rgba(46,74,136,.14); --zinc:#C9CFD8;
+  --f-d:'Anton','Impact','Arial Narrow Bold',sans-serif; --f-b:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --f-m:'JetBrains Mono',ui-monospace,Consolas,monospace;
+  font-family:var(--f-b); color:var(--ink); background:var(--paper); width:100%; overflow-x:clip; -webkit-font-smoothing:antialiased;
+}
+#fx *,#fx *::before,#fx *::after{box-sizing:border-box}
+#fx a{color:inherit;text-decoration:none}
+#fx img{display:block;max-width:100%}
+#fx button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+#fx svg{display:block}
+#fx .fx-wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,5vw,64px)}
+
+/* ---------- shared type ---------- */
+#fx .fx-label{font-family:var(--f-m);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+#fx .fx-label--light{color:rgba(255,255,255,.55)}
+#fx .fx-h{font-family:var(--f-d);font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em;margin:0;font-size:clamp(40px,5.2vw,86px)}
+#fx .fx-h span,#fx .fx-h em{display:block}
+#fx .fx-h em{font-style:normal;color:var(--red)}
+#fx .fx-h--xl{font-size:clamp(46px,7vw,118px)}
+#fx .fx-h--light{color:#fff}
+#fx .fx-center{text-align:center}
+#fx .fx-lede{font-size:clamp(15px,1.25vw,18px);line-height:1.6;color:var(--muted);max-width:420px;margin:0}
+#fx .fx-lede b{color:var(--red)}
+#fx .fx-lede--light{color:rgba(255,255,255,.75);max-width:620px;margin:24px auto 0}
+#fx .fx-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+#fx .fx-btn,#fx .fx-btn-o{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:999px;font-size:14px;font-weight:600;transition:transform .25s,background .25s,color .25s,border-color .25s}
+#fx .fx-btn{background:var(--red);color:#fff}
+#fx .fx-btn:hover{transform:translateY(-2px);background:#a91a17}
+#fx .fx-btn-o{border:1px solid rgba(15,21,34,.18);background:rgba(255,255,255,.6);backdrop-filter:blur(6px)}
+#fx .fx-btn-o:hover{border-color:var(--ink)}
+#fx .fx-btn svg,#fx .fx-btn-o svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .25s}
+#fx .fx-btn:hover svg,#fx .fx-btn-o:hover svg{transform:translateX(3px)}
+#fx .fx-card-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--f-m);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#fx .fx-card-top em{font-style:normal;background:var(--ink);color:#fff;padding:5px 10px;border-radius:999px;font-size:9.5px}
+
+/* ---------- reveal ---------- */
+#fx [data-r]{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+#fx [data-r].in{opacity:1;transform:none}
+
+/* ================= STORY ================= */
+#fx .fx-story{position:relative;height:820vh}
+#fx .fx-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--paper);color:var(--ink);transition:color .6s}
+#fx .fx-stage-grid{position:absolute;inset:0;z-index:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.45;mask-image:radial-gradient(ellipse at 50% 45%,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse at 50% 45%,#000 30%,transparent 80%)}
+#fx .fx-ghost{position:absolute;z-index:1;right:4vw;top:50%;transform:translateY(-50%);font-family:var(--f-d);font-size:clamp(160px,30vw,460px);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(198,33,30,.22);opacity:0;pointer-events:none;white-space:nowrap}
+#fx #fx-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;display:block}
+#fx .fx-nav{position:absolute;z-index:6;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,4vw,48px)}
+#fx .fx-logo{display:flex;align-items:center;gap:12px}
+#fx .fx-logo img{height:30px;width:auto;transition:filter .6s}
+#fx .fx-logo span{font-family:var(--f-m);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);border-left:1px solid var(--line);padding-left:12px}
+#fx .fx-nav nav{display:flex;gap:8px}
+#fx .fx-pill{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(15,21,34,.16);background:rgba(255,255,255,.7);backdrop-filter:blur(8px);font-size:13px;font-weight:600;transition:transform .25s}
+#fx .fx-pill:hover{transform:translateY(-1px)}
+#fx .fx-pill i{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(198,33,30,.15)}
+#fx .fx-pill--dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+#fx .fx-stage.is-night .fx-logo img{filter:brightness(0) invert(1)}
+#fx .fx-stage.is-night .fx-pill:not(.fx-pill--dark){background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.2)}
+#fx .fx-stage.is-night .fx-pill--dark{background:#fff;color:var(--ink)}
+#fx .fx-stage.is-night .fx-logo span{color:rgba(255,255,255,.6);border-color:rgba(255,255,255,.2)}
+
+/* hero */
+#fx .fx-hero{position:absolute;inset:0;z-index:4;pointer-events:none}
+#fx .fx-hero a{pointer-events:auto}
+#fx .fx-hero-h{margin:0;font-family:var(--f-d);font-weight:400;text-transform:uppercase;line-height:.84}
+#fx .fx-hero-h .l1,#fx .fx-hero-h .l2{position:absolute;display:block;overflow:hidden;padding:.04em 0}
+#fx .fx-hero-h .l1{left:clamp(16px,4vw,48px);top:clamp(80px,12vh,120px);font-size:clamp(64px,12.5vw,220px)}
+#fx .fx-hero-h .l2{right:clamp(16px,4vw,48px);bottom:clamp(60px,9vh,96px);font-size:clamp(64px,12.5vw,220px);color:var(--red)}
+#fx .fx-hero-h .l1>span,#fx .fx-hero-h .l2>span{display:block;transform:translateY(105%);animation:fxUp 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+#fx .fx-hero-h .l2>span{animation-delay:.18s}
+@keyframes fxUp{to{transform:none}}
+#fx .fx-hero-side{position:absolute;right:clamp(16px,4vw,48px);top:clamp(96px,14vh,140px);width:min(330px,30vw);text-align:right;opacity:0;animation:fxFade 1s .5s forwards}
+#fx .fx-hero-side p{margin:0 0 18px;font-size:15px;line-height:1.55;color:var(--muted)}
+#fx .fx-hero-spec{position:absolute;left:clamp(16px,4vw,48px);bottom:clamp(64px,10vh,100px);font-family:var(--f-m);font-size:11px;line-height:1.9;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:0;animation:fxFade 1s .7s forwards}
+#fx .fx-scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--f-m);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+#fx .fx-scroll-hint i{width:1px;height:26px;background:var(--muted);transform-origin:top;animation:fxLine 1.8s ease-in-out infinite}
+@keyframes fxLine{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@keyframes fxFade{to{opacity:1}}
+
+/* panels */
+#fx .fx-panel{position:absolute;z-index:4;left:clamp(16px,5vw,72px);bottom:clamp(70px,13vh,140px);width:min(540px,40vw);opacity:0;pointer-events:none;will-change:opacity,transform}
+#fx .fx-panel.on{pointer-events:auto}
+#fx .fx-panel p{font-size:15px;line-height:1.6;color:var(--muted);margin:18px 0 0;max-width:400px}
+#fx .fx-meter{margin-top:26px;display:flex;flex-direction:column}
+#fx .fx-meter small{font-family:var(--f-m);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+#fx .fx-meter b{font-family:var(--f-d);font-weight:400;font-size:clamp(54px,6vw,92px);line-height:1}
+#fx .fx-meter b i{font-style:normal;color:#9AA6B9}
+#fx .fx-flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:24px}
+#fx .fx-flow span{font-family:var(--f-m);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);transition:all .35s}
+#fx .fx-flow span.on{background:var(--ink);border-color:var(--ink);color:#fff}
+#fx .fx-flow i{width:14px;height:1px;background:#9AA6B9}
+#fx .fx-finishes{display:flex;gap:10px;margin-top:24px}
+#fx .fx-finishes div{flex:1;border:1px solid var(--line);border-radius:14px;padding:14px;transition:all .35s;background:rgba(255,255,255,.5)}
+#fx .fx-finishes b{display:block;font-family:var(--f-d);font-weight:400;font-size:30px;line-height:1}
+#fx .fx-finishes small{font-family:var(--f-m);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+#fx .fx-finishes div.on{background:var(--ink);color:#fff;border-color:var(--ink);transform:translateY(-4px)}
+#fx .fx-finishes div.on small{color:rgba(255,255,255,.6)}
+#fx .fx-stage.is-night .fx-panel{color:#fff}
+#fx .fx-stage.is-night .fx-panel p{color:rgba(255,255,255,.7)}
+#fx .fx-stage.is-night .fx-label{color:rgba(255,255,255,.5)}
+#fx .fx-stage.is-night .fx-btn-o{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.25)}
+#fx .fx-dots{position:absolute;z-index:5;left:clamp(16px,5vw,72px);bottom:26px;display:flex;align-items:center;gap:0}
+#fx .fx-dots span{position:relative;width:9px;height:9px;border-radius:50%;border:1.5px solid #9AA6B9;margin-right:34px;cursor:pointer;transition:all .3s}
+#fx .fx-dots span::after{content:"";position:absolute;left:10px;top:3px;width:30px;height:1px;background:#C3CBD8}
+#fx .fx-dots span:last-child{margin-right:0}#fx .fx-dots span:last-child::after{display:none}
+#fx .fx-dots span.on{background:var(--red);border-color:var(--red)}
+#fx .fx-dots span.on::after{background:var(--red)}
+#fx .fx-dots span.cur{box-shadow:0 0 0 4px rgba(198,33,30,.18)}
+#fx.fx-no3d #fx-canvas{display:none}
+
+/* ================= MANIFESTO / BLUEPRINT ================= */
+#fx .fx-dark{position:relative;background:var(--night);color:#fff;padding-bottom:clamp(80px,10vw,140px);background-image:linear-gradient(rgba(61,99,201,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(61,99,201,.12) 1px,transparent 1px);background-size:44px 44px}
+#fx .fx-stripe{height:22px;background:repeating-linear-gradient(-45deg,var(--red) 0 22px,#fff 22px 44px)}
+#fx .fx-manifesto{padding-top:clamp(90px,12vw,170px);padding-bottom:clamp(60px,8vw,110px);text-align:center}
+#fx .fx-words{font-family:var(--f-d);text-transform:uppercase;font-size:clamp(44px,7vw,120px);line-height:.95;margin:0 auto;max-width:1150px}
+#fx .fx-words .w{opacity:.12;transition:opacity .35s,color .35s}
+#fx .fx-words .w.on{opacity:1}
+#fx .fx-words .w.acc.on{color:var(--red)}
+#fx .fx-figs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,32px);align-items:stretch}
+#fx .fx-rot-row{display:flex;justify-content:center;margin-top:clamp(48px,6vw,80px)}
+/* wing nut animation (end view) */
+#fx .fx-draw .wn *{stroke-dasharray:none;stroke-dashoffset:0;transition:none}
+#fx .fx-draw .wn .body{stroke:#fff;fill:rgba(126,160,255,.18)}
+#fx .fx-draw .wn .teeth{stroke:#7EA0FF;stroke-width:1.4}
+#fx .fx-draw .wn .thread{stroke:rgba(255,255,255,.45);stroke-width:1;stroke-dasharray:3 3}
+#fx .fx-draw .wn .wing{stroke:var(--red);stroke-width:5;stroke-linecap:round}
+#fx .fx-draw .wn .plate{stroke:#fff;fill:rgba(198,33,30,.35)}
+#fx .fx-draw .wn .head{stroke:#fff;fill:rgba(255,255,255,.12)}
+#fx .fx-draw .wn .shank{stroke:#fff;stroke-width:1.4}
+#fx .fx-draw .wn .turn{stroke:var(--red);stroke-width:1.6;opacity:0}
+#fx .fx-draw .wn{transform-box:fill-box;transform-origin:50% 50%;opacity:0}
+#fx .fx-fig--wn.in .wn-nut{animation:fxNut 7s 1.4s infinite}
+#fx .fx-fig--wn.in .wn-bolt{animation:fxBolt 7s 1.4s infinite}
+#fx .fx-fig--wn.in .wn .turn{animation:fxTurn 7s 1.4s infinite}
+#fx .fx-draw text.st{fill:rgba(255,255,255,.3);transition:none}
+#fx .fx-fig--wn.in text.s1{animation:fxS1 7s 1.4s infinite}
+#fx .fx-fig--wn.in text.s2{animation:fxS2 7s 1.4s infinite}
+#fx .fx-fig--wn.in text.s3{animation:fxS3 7s 1.4s infinite}
+@keyframes fxNut{0%{opacity:0;transform:translateY(-120px) scaleX(.6)}8%{opacity:1;transform:translateY(-120px) scaleX(.6)}26%{transform:translateY(30px) scaleX(.6)}44%{transform:translateY(30px) scaleX(1)}54%,88%{opacity:1;transform:translateY(0) scaleX(1)}96%,100%{opacity:0;transform:translateY(0) scaleX(1)}}
+@keyframes fxBolt{0%,56%{opacity:0;transform:translateY(-70px)}70%,88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0;transform:translateY(0)}}
+@keyframes fxTurn{0%,70%{opacity:0}74%,86%{opacity:1}90%,100%{opacity:0}}
+@keyframes fxS1{0%,6%{fill:rgba(255,255,255,.3)}8%,28%{fill:#fff}30%,100%{fill:rgba(255,255,255,.3)}}
+@keyframes fxS2{0%,28%{fill:rgba(255,255,255,.3)}30%,52%{fill:#fff}54%,100%{fill:rgba(255,255,255,.3)}}
+@keyframes fxS3{0%,54%{fill:rgba(255,255,255,.3)}56%,90%{fill:#ff6a66}92%,100%{fill:rgba(255,255,255,.3)}}
+#fx .fx-fig{margin:0;border:1px solid rgba(61,99,201,.3);border-radius:20px;padding:24px;background:rgba(10,16,34,.6)}
+#fx .fx-fig figcaption{font-family:var(--f-m);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-top:14px}
+#fx .fx-draw path,#fx .fx-draw circle{fill:none;stroke:#7EA0FF;stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s cubic-bezier(.4,.1,.2,1)}
+#fx .fx-draw .thin{stroke-width:.8;stroke:rgba(255,255,255,.5)}
+#fx .fx-draw .acc{stroke:var(--red);stroke-width:2.2}
+#fx .fx-fig.in .fx-draw path,#fx .fx-fig.in .fx-draw circle{stroke-dashoffset:0}
+#fx .fx-draw text{fill:#fff;font-family:var(--f-m);font-size:13px;text-anchor:middle;opacity:0;transition:opacity .8s 1.6s}
+#fx .fx-draw text.sm{font-size:8px;letter-spacing:.12em;fill:rgba(255,255,255,.65)}
+#fx .fx-draw text.l{text-anchor:end}
+#fx .fx-draw text.r{text-anchor:middle}
+#fx .fx-fig.in .fx-draw text{opacity:1}
+#fx .fx-rot{position:relative;width:clamp(180px,20vw,260px);aspect-ratio:1;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.12);border-radius:50%}
+#fx .fx-rot-text{position:absolute;inset:0;width:100%;height:100%;animation:fxRotate 25s linear infinite}
+#fx .fx-rot-text text{font-family:var(--f-m);font-size:4.6px;letter-spacing:1.85px;fill:#fff;opacity:.85;text-transform:uppercase}
+#fx .fx-rot-cta{width:42%;aspect-ratio:1;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;transition:transform .35s;box-shadow:0 0 0 10px rgba(198,33,30,.15)}
+#fx .fx-rot-cta:hover{transform:scale(1.08) rotate(8deg)}
+#fx .fx-rot-cta svg{width:38%;height:38%;fill:none;stroke:#fff;stroke-width:2.2}
+@keyframes fxRotate{to{transform:rotate(360deg)}}
+
+/* ================= LIGHT SECTIONS ================= */
+#fx .fx-light{background:#fff;padding:clamp(80px,10vw,150px) 0}
+#fx .fx-grey{background:var(--paper);padding:clamp(80px,10vw,150px) 0}
+#fx .fx-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,72px)}
+#fx .fx-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+#fx [data-tilt]{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,opacity .9s cubic-bezier(.2,.7,.2,1)}
+#fx [data-tilt].in:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px)}
+#fx .fx-pillar{border-radius:24px;padding:22px 22px 30px;min-height:360px;display:flex;flex-direction:column}
+#fx .fx-pillar.t1{background:#EEF2FA}#fx .fx-pillar.t2{background:#FBEDEC}#fx .fx-pillar.t3{background:#F1F2F5}#fx .fx-pillar.t4{background:#FFF6E8}
+#fx .fx-pillar:hover{box-shadow:0 30px 60px rgba(15,21,34,.1)}
+#fx .fx-icon{width:86px;height:86px;margin:40px 0 auto;border-radius:24px;display:flex;align-items:center;justify-content:center;background:var(--navy);transform:rotate(-6deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+#fx .fx-pillar.t2 .fx-icon,#fx .fx-pillar.t4 .fx-icon{background:var(--red);border-radius:50%;transform:rotate(6deg)}
+#fx .fx-pillar:hover .fx-icon{transform:rotate(0) scale(1.08)}
+#fx .fx-icon svg{width:44px;height:44px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#fx .fx-pillar h3{font-family:var(--f-d);font-weight:400;text-transform:uppercase;font-size:34px;margin:34px 0 10px;line-height:1}
+#fx .fx-pillar p{margin:0;font-size:14.5px;line-height:1.6;color:var(--muted)}
+
+/* products */
+#fx .fx-filters{display:inline-flex;flex-wrap:wrap;gap:2px;padding:5px;background:#fff;border-radius:999px;box-shadow:0 1px 2px rgba(15,21,34,.05),0 0 0 1px #E6EAF1}
+#fx .fx-filters button{height:38px;padding:0 16px;border-radius:999px;font-size:13.5px;font-weight:500;color:var(--muted);transition:background .25s,color .25s}
+#fx .fx-filters button i{font-style:normal;font-size:11px;margin-left:7px;opacity:.55}
+#fx .fx-filters button:hover{color:var(--ink)}
+#fx .fx-filters button.on{background:var(--ink);color:#fff}
+#fx .fx-products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+#fx .fx-prod{position:relative;background:#fff;border-radius:22px;padding:8px;box-shadow:0 1px 2px rgba(15,21,34,.04);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+#fx .fx-prod.in:hover{transform:translateY(-6px);box-shadow:0 26px 50px -18px rgba(15,21,34,.22)}
+#fx .fx-prod.is-hidden{display:none}
+#fx .fx-prod.pop{animation:fxPop .5s cubic-bezier(.2,.8,.2,1)}
+#fx .fx-prod.flash{animation:fxFlash 1.8s ease}
+@keyframes fxPop{from{opacity:0;transform:translateY(16px) scale(.97)}}
+@keyframes fxFlash{0%,100%{box-shadow:0 0 0 0 rgba(198,33,30,0)}15%,65%{box-shadow:0 0 0 3px var(--red)}}
+#fx .fx-prod-img{position:relative;aspect-ratio:1/.86;border-radius:16px;background:#F2F4F8;display:flex;align-items:center;justify-content:center;padding:26px;overflow:hidden}
+#fx .fx-prod-img img:first-child{max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+#fx .fx-prod:hover .fx-prod-img img:first-child{transform:scale(1.07)}
+#fx .fx-prod-img .wm{position:absolute;right:12px;bottom:12px;height:11px;width:auto;opacity:.18}
+#fx .fx-prod-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 10px 10px 12px}
+#fx .fx-prod h4{margin:0;font-size:15.5px;font-weight:600;letter-spacing:-.01em;line-height:1.3;color:var(--ink)}
+#fx .fx-prod p{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+#fx .fx-prod-go{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px #E3E8F0;transition:background .3s,color .3s,box-shadow .3s,transform .4s}
+#fx .fx-prod-go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+#fx .fx-prod:hover .fx-prod-go{background:var(--red);color:#fff;box-shadow:none;transform:rotate(45deg)}
+
+/* ================= CONFIGURATOR ================= */
+#fx .fx-config{background:var(--night);color:#fff;padding:clamp(80px,10vw,150px) 0}
+#fx .fx-cfg{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;margin-top:clamp(36px,4vw,60px)}
+#fx .fx-cfg-view{position:relative;min-height:560px;border-radius:24px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#18254A,#0C1430 70%);border:1px solid rgba(61,99,201,.3);cursor:grab}
+#fx .fx-cfg-view:active{cursor:grabbing}
+#fx #fx-cfg-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+#fx .fx-cfg-tag,#fx .fx-cfg-foot{position:absolute;left:20px;font-family:var(--f-m);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);pointer-events:none}
+#fx .fx-cfg-tag{top:18px}#fx .fx-cfg-foot{bottom:18px}
+#fx .fx-cfg-chip{position:absolute;top:14px;right:16px;font-family:var(--f-m);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;gap:8px;pointer-events:none}
+#fx .fx-cfg-chip::before{content:"";width:6px;height:6px;border-radius:50%;background:#7EA0FF}
+#fx .fx-cfg-ctrl{display:flex;flex-direction:column;gap:6px}
+#fx .fx-ctl{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+#fx .fx-ctl--split{display:grid;grid-template-columns:auto 1fr;gap:28px}
+#fx .fx-ctl-h{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:14px}
+#fx .fx-ctl-h span{font-family:var(--f-m);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+#fx .fx-ctl-h b{font-family:var(--f-d);font-weight:400;font-size:34px;line-height:.9}
+#fx .fx-ctl-h b i{font-style:normal;font-size:.5em;margin-left:3px;color:rgba(255,255,255,.5)}
+#fx .fx-ctl-s{display:flex;justify-content:space-between;font-family:var(--f-m);font-size:9.5px;letter-spacing:.12em;color:rgba(255,255,255,.35);margin-top:10px;text-transform:uppercase}
+#fx input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;margin:0;cursor:pointer}
+#fx input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--red) var(--v,40%),rgba(255,255,255,.15) var(--v,40%))}
+#fx input[type=range]::-moz-range-track{height:2px;background:rgba(255,255,255,.15)}
+#fx input[type=range]::-moz-range-progress{height:2px;background:var(--red)}
+#fx input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:24px;margin-top:-11px;border-radius:5px;background:var(--red);border:2px solid #fff;box-shadow:0 4px 12px rgba(198,33,30,.5)}
+#fx input[type=range]::-moz-range-thumb{width:14px;height:22px;border-radius:5px;background:var(--red);border:2px solid #fff}
+#fx input[type=range]:focus-visible{outline:2px solid #7EA0FF;outline-offset:4px}
+#fx .fx-seg{display:flex;gap:6px}
+#fx .fx-seg button{width:52px;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.14);font-family:var(--f-d);font-size:22px;transition:all .25s}
+#fx .fx-seg button.on,#fx .fx-mounts button.on,#fx .fx-swatches button.on{border-color:var(--red);background:rgba(198,33,30,.14);color:#fff}
+#fx .fx-swatches{display:flex;gap:6px}
+#fx .fx-swatches button{flex:1;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;gap:8px;font-family:var(--f-m);font-size:11px;letter-spacing:.1em;transition:all .25s}
+#fx .fx-swatches i{width:16px;height:16px;border-radius:4px}
+#fx .s-ms{background:linear-gradient(135deg,#7a8089,#4c5159)}#fx .s-gi{background:linear-gradient(135deg,#f2f4f7,#b9c0ca)}#fx .s-zam{background:linear-gradient(135deg,#c5ccd5,#8a94a1)}
+#fx .fx-mounts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#fx .fx-mounts button{text-align:left;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.14);font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px;transition:all .25s}
+#fx .fx-mounts svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2;margin-bottom:8px;opacity:.85}
+#fx .fx-mounts small{font-family:var(--f-m);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45);font-weight:400}
+#fx .fx-seg button:hover,#fx .fx-mounts button:hover,#fx .fx-swatches button:hover{border-color:rgba(255,255,255,.4)}
+#fx .fx-bom{margin-top:14px;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:20px;background:rgba(255,255,255,.03)}
+#fx .fx-bom-h{display:flex;justify-content:space-between;font-family:var(--f-m);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:14px}
+#fx .fx-bom-h span:last-child{color:#7EA0FF}
+#fx .fx-bom-g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 18px;margin-bottom:20px}
+#fx .fx-bom-g small{display:block;font-family:var(--f-m);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+#fx .fx-bom-g b{font-family:var(--f-d);font-weight:400;font-size:36px;line-height:1.05;color:#fff}
+#fx .fx-bom-g div:first-child b{color:var(--red)}
+#fx .fx-bom-g b i{font-style:normal;font-size:.45em;margin-left:3px;color:rgba(255,255,255,.5)}
+#fx .fx-note{font-family:var(--f-m);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.35);margin:14px 0 0}
+
+/* ================= PRECISION ================= */
+#fx .fx-precision{position:relative;background:linear-gradient(135deg,#1a1a1a 0%,var(--navy) 100%);color:#fff;padding:clamp(100px,12vw,170px) 0 0;overflow:hidden}
+#fx .fx-dotsbg{position:absolute;inset:0;opacity:.1;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:30px 30px}
+#fx .fx-precision-in{position:relative;text-align:center}
+#fx .fx-tagpill{display:inline-block;padding:8px 20px;border:1px solid var(--red);border-radius:999px;font-family:var(--f-m);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ff6a66;margin-bottom:30px}
+#fx .fx-stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(60px,7vw,100px);border-top:1px solid rgba(255,255,255,.15)}
+#fx .fx-stats div{padding:30px 10px;text-align:left;border-right:1px solid rgba(255,255,255,.1)}
+#fx .fx-stats div:last-child{border-right:0}
+#fx .fx-stats small{font-family:var(--f-m);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+#fx .fx-stats b{display:block;font-family:var(--f-d);font-weight:400;font-size:clamp(54px,6.5vw,100px);line-height:1;margin-top:10px}
+#fx .fx-stats b i{font-style:normal;font-size:.35em;margin-left:4px;color:rgba(255,255,255,.55)}
+#fx .fx-marquee{position:relative;margin-top:clamp(50px,6vw,80px);background:var(--ink);border-top:3px solid var(--red);overflow:hidden;padding:16px 0}
+#fx .fx-marquee-in{display:flex;width:max-content;animation:fxMarq 36s linear infinite}
+#fx .fx-marquee span{font-family:var(--f-m);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#FFD8D6;white-space:nowrap;padding:0 26px;display:flex;align-items:center;gap:52px}
+#fx .fx-marquee span::after{content:"";width:6px;height:6px;background:var(--red);transform:rotate(45deg);margin-right:-26px}
+@keyframes fxMarq{to{transform:translateX(-50%)}}
+
+/* applications */
+#fx .fx-apps{display:grid;grid-template-columns:minmax(280px,.75fr) 1.6fr;gap:24px;align-items:start}
+#fx .fx-apps-list{display:flex;flex-direction:column;gap:10px}
+#fx .fx-app{display:grid;grid-template-columns:auto 1fr;gap:0 14px;text-align:left;padding:18px 20px;border-radius:18px;background:var(--paper);transition:background .35s,color .35s}
+#fx .fx-app:hover{background:#E9EDF5}
+#fx .fx-app .n{font-family:var(--f-m);font-size:11px;color:var(--muted);padding-top:7px}
+#fx .fx-app b{display:block;font-family:var(--f-d);font-weight:400;font-size:26px;line-height:1.1;text-transform:uppercase}
+#fx .fx-app small{display:block;font-size:13.5px;line-height:1.5;color:var(--muted);margin-top:3px}
+#fx .fx-app .chips{grid-column:2;display:none;flex-wrap:wrap;gap:6px;margin-top:14px}
+#fx .fx-app.on{background:var(--ink);color:#fff}
+#fx .fx-app.on .n,#fx .fx-app.on small{color:rgba(255,255,255,.6)}
+#fx .fx-app.on .chips{display:flex}
+#fx .fx-chip{font-size:12px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);transition:background .25s}
+#fx .fx-chip:hover,#fx .fx-chip.hl{background:var(--red);box-shadow:none}
+#fx .fx-apps-stage{position:relative;aspect-ratio:640/440;border-radius:24px;background:radial-gradient(ellipse at 50% 30%,#fff,#ECEFF5 80%)}
+#fx #fx-app-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;border-radius:24px;cursor:grab;touch-action:pan-y}
+#fx #fx-app-canvas:active{cursor:grabbing}
+#fx .fx-app-tag{position:absolute;left:18px;top:16px;font-family:var(--f-m);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);pointer-events:none}
+#fx .fx-hots,#fx .fx-hotset{position:absolute;inset:0;pointer-events:none}
+#fx .fx-hotset .fx-hot{display:none}
+#fx .fx-hotset.on .fx-hot{display:flex;pointer-events:auto}
+#fx .fx-hot{position:absolute;z-index:2;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--red);color:#fff;font-family:var(--f-m);font-size:11px;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(255,255,255,.9);opacity:0;transform:scale(.3);transition:opacity .4s,transform .45s cubic-bezier(.3,1.6,.5,1),background .25s}
+#fx .fx-apps-stage.ready .fx-hotset.on .fx-hot{opacity:1;transform:none;transition-delay:calc(var(--i,0) * .1s),calc(var(--i,0) * .1s),0s;animation:fxPulse 2.2s .6s infinite}
+#fx .fx-apps-stage.ready .fx-hotset.on .fx-hot.off{opacity:0;pointer-events:none}
+#fx .fx-hot:hover,#fx .fx-hot.act{background:var(--ink)}
+@keyframes fxPulse{0%{box-shadow:0 0 0 3px rgba(255,255,255,.9),0 0 0 3px rgba(198,33,30,.45)}70%,100%{box-shadow:0 0 0 3px rgba(255,255,255,.9),0 0 0 16px rgba(198,33,30,0)}}
+#fx .fx-tip{position:absolute;z-index:5;width:250px;display:flex;gap:12px;align-items:center;padding:10px;background:#fff;border-radius:16px;box-shadow:0 26px 50px -16px rgba(15,21,34,.3),0 0 0 1px rgba(15,21,34,.05);opacity:0;pointer-events:none;transition:opacity .25s}
+#fx .fx-tip.on{opacity:1;pointer-events:auto}
+#fx .fx-tip img{flex:none;width:68px;height:68px;object-fit:contain;padding:6px;border-radius:10px;background:#F2F4F8;mix-blend-mode:multiply}
+#fx .fx-tip b{display:block;font-size:14px;font-weight:600;line-height:1.3}
+#fx .fx-tip small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+#fx .fx-tip button{margin-top:6px;font-size:12.5px;font-weight:600;color:var(--red);padding:0}
+#fx .fx-traits{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:clamp(48px,6vw,80px);padding-top:32px;border-top:1px solid #E6EAF1}
+#fx .fx-traits>div{display:flex;gap:16px}
+#fx .fx-ico{flex:none;width:58px;height:58px;border-radius:17px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#4C72DA,#2E4A88 72%);box-shadow:0 12px 24px -10px rgba(46,74,136,.6),inset 0 1px 0 rgba(255,255,255,.28);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+#fx .fx-ico svg{width:36px;height:36px;overflow:visible}
+#fx .fx-traits>div:hover .fx-ico{transform:translateY(-3px) rotate(-4deg)}
+#fx .fx-traits b{display:block;font-size:15.5px;font-weight:600;margin-bottom:4px}
+#fx .fx-traits span{font-size:14px;line-height:1.55;color:var(--muted)}
+
+/* contact */
+#fx .fx-contact2{background:#fff;padding:clamp(80px,10vw,150px) 0 36px;border-top:1px solid #EEF1F6}
+#fx .fx-contact-top{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,72px)}
+#fx .fx-contact-top p{max-width:380px;margin:0;font-size:16px;line-height:1.65;color:var(--muted)}
+#fx .fx-h--mega{font-size:clamp(64px,11vw,190px);line-height:.86}
+#fx .fx-line{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(150px,260px) 1fr auto;align-items:center;gap:24px;padding:30px 12px;border-top:1px solid #E3E8F0}
+#fx .fx-line + .fx-foot2{border-top:1px solid #E3E8F0}
+#fx .fx-line::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--red);transform:scaleY(0);transform-origin:bottom;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+#fx .fx-line small{font-family:var(--f-m);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);transition:color .3s}
+#fx .fx-line b{font-size:clamp(26px,4.2vw,58px);font-weight:600;letter-spacing:-.025em;line-height:1.1;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+#fx .fx-line .arr{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px #D7DDE7;transition:background .4s,color .4s,box-shadow .4s,transform .5s}
+#fx .fx-line .arr svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+#fx .fx-line:hover{color:#fff}
+#fx .fx-line:hover::before{transform:scaleY(1)}
+#fx .fx-line:hover small{color:rgba(255,255,255,.75)}
+#fx .fx-line:hover b{transform:translateX(12px)}
+#fx .fx-line:hover .arr{background:#fff;color:var(--red);box-shadow:none;transform:rotate(45deg)}
+#fx .fx-foot2{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:32px;font-family:var(--f-m);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#fx .fx-foot2 img{height:26px;width:auto;filter:brightness(.2)}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:1100px){
+  #fx .fx-pillars{grid-template-columns:repeat(2,1fr)}
+  #fx .fx-products{grid-template-columns:repeat(3,1fr)}
+  #fx .fx-apps{grid-template-columns:1fr}
+  #fx .fx-apps-list{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+  #fx .fx-app{flex:0 0 min(300px,78%);scroll-snap-align:start}
+  #fx .fx-cfg{grid-template-columns:1fr}
+  #fx .fx-cfg-view{min-height:420px}
+  #fx .fx-figs{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  #fx .fx-story{height:700vh}
+  #fx .fx-logo span,#fx .fx-pill:not(.fx-pill--dark){display:none}
+  #fx .fx-hero-h .l1{top:84px;font-size:clamp(52px,16vw,120px)}
+  #fx .fx-hero-h .l2{bottom:110px;font-size:clamp(52px,16vw,120px)}
+  #fx .fx-hero-side{display:none}
+  #fx .fx-hero-spec{bottom:64px;font-size:9.5px}
+  #fx .fx-panel{left:16px;right:16px;width:auto;bottom:62px;padding:18px;border-radius:20px;background:rgba(243,245,249,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  #fx .fx-stage.is-night .fx-panel{background:rgba(10,16,34,.75)}
+  #fx .fx-panel p{font-size:13.5px;margin-top:10px}
+  #fx .fx-h{font-size:clamp(34px,10vw,56px)}
+  #fx .fx-meter{margin-top:12px}#fx .fx-meter b{font-size:46px}
+  #fx .fx-finishes b{font-size:22px}#fx .fx-finishes div{padding:10px}
+  #fx .fx-ghost{top:34%;right:-4vw}
+  #fx .fx-dots{left:50%;transform:translateX(-50%);bottom:22px}
+  #fx .fx-dots span{margin-right:20px}#fx .fx-dots span::after{width:16px}
+  #fx .fx-scroll-hint{display:none}
+  #fx .fx-figs{grid-template-columns:1fr}
+  #fx .fx-pillars{grid-template-columns:1fr}
+  #fx .fx-products{grid-template-columns:repeat(2,1fr);gap:12px}
+  #fx .fx-prod-img{padding:16px}
+  #fx .fx-prod-meta{padding:12px 6px 6px 8px}
+  #fx .fx-prod h4{font-size:14px}
+  #fx .fx-prod-go{display:none}
+  #fx .fx-traits{grid-template-columns:1fr}
+  #fx .fx-tip{width:210px}
+  #fx .fx-hot{width:26px;height:26px;margin:-13px 0 0 -13px}
+  #fx .fx-line{grid-template-columns:1fr auto;gap:6px 16px;padding:24px 4px}
+  #fx .fx-line small{grid-column:1}
+  #fx .fx-line b{grid-column:1;font-size:clamp(22px,7vw,34px);overflow-wrap:anywhere}
+  #fx .fx-line .arr{grid-column:2;grid-row:1/3;width:46px;height:46px}
+  #fx .fx-pillar{min-height:0}
+  #fx .fx-stats{grid-template-columns:1fr 1fr}
+  #fx .fx-stats div:nth-child(2){border-right:0}
+  #fx .fx-stats div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}
+  #fx .fx-ctl--split{grid-template-columns:1fr}
+  #fx .fx-bom-g{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){
+  #fx .fx-products{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  #fx .fx-draw .wn{animation:none!important;opacity:1;transform:none}
+  #fx .fx-draw .wn .turn{opacity:0}
+  #fx *,#fx *::before,#fx *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  #fx .fx-marquee-in{animation:none}
+}
+</style>
+
+<script>
+(function () {
+  'use strict';
+  var root = document.getElementById('fx');
+  if (!root) return;
+  var $ = function (s) { return root.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(root.querySelectorAll(s)); };
+  var clamp = function (v, a, b) { return Math.min(b === undefined ? 1 : b, Math.max(a === undefined ? 0 : a, v)); };
+  var seg = function (p, r) { return clamp((p - r[0]) / (r[1] - r[0])); };
+  var eo = function (t) { return 1 - Math.pow(1 - t, 3); };
+  var eio = function (t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+  var back = function (t) { var c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- shared story timeline (read by the 3D module too) ---- */
+  var T = {
+    plates: [.20, .26], bolts: [.245, .285], uprights: [.26, .335],
+    tier: function (i) { return [.37 + i * .03, .42 + i * .03]; },
+    cleat: function (i) { return [.415 + i * .03, .44 + i * .03]; },
+    arms: [.48, .51],
+    beams: [.53, .57], topClamps: [.565, .585], rods: [.575, .605], trap: [.60, .63],
+    pipes: function (i) { return [.615 + i * .012, .655 + i * .012]; },
+    pipeClamps: [.66, .68], tray: [.625, .66], conduits: [.635, .668],
+    finish: [.70, .81], night: [.82, .87], clones: [.84, .95], racks: [.86, .97], leds: [.9, .96]
+  };
+  var S = window.__fx = { p: 0, target: 0, T: T, config: null, seg: seg };
+
+  /* ================= STORY OVERLAYS ================= */
+  var story = $('#fx-story'), stage = $('#fx-stage'), hero = $('#fx-hero'), ghost = $('#fx-ghost');
+  var panels = $$('.fx-panel'), dots = $$('#fx-dots span');
+  var cBolts = $('#fx-c-bolts'), cJoints = $('#fx-c-joints');
+  var flow = $$('#fx-flow span'), fins = $$('#fx-finishes div');
+  var stageStarts = [0, .20, .36, .52, .68, .82];
+  var ghostText = ['', '', '01', '02', '03', '', ''];
+
+  function vis(p, a, b, f) {
+    f = f || .025;
+    var i = a <= 0 ? 1 : clamp((p - a) / f), o = b >= 1 ? 1 : 1 - clamp((p - (b - f)) / f);
+    return Math.min(i, o);
+  }
+  function mix(c1, c2, t) {
+    var a = parseInt(c1.slice(1), 16), b = parseInt(c2.slice(1), 16);
+    var r = Math.round(((a >> 16) & 255) + ((((b >> 16) & 255) - ((a >> 16) & 255)) * t));
+    var g = Math.round(((a >> 8) & 255) + ((((b >> 8) & 255) - ((a >> 8) & 255)) * t));
+    var bl = Math.round((a & 255) + (((b & 255) - (a & 255)) * t));
+    return 'rgb(' + r + ',' + g + ',' + bl + ')';
+  }
+  function finishAt(p) {
+    if (p < T.finish[0]) return 'GI';
+    var f = seg(p, T.finish) * 3;
+    return f < 1 ? 'MS' : f < 2 ? 'ZAM' : 'GI';
+  }
+  S.finishAt = finishAt;
+
+  // the hero hands straight over to the build: scroll skips the story's 0.10–0.20 hold
+  function toStory(raw) { return raw <= .1 ? raw : .2 + (raw - .1) * (.8 / .9); }
+  function fromStory(p) { return p <= .1 ? p : .1 + (p - .2) * (.9 / .8); }
+  function readScroll() {
+    var r = story.getBoundingClientRect();
+    var total = r.height - window.innerHeight;
+    S.target = toStory(total > 0 ? clamp(-r.top / total) : 0);
+  }
+
+  var lastIdx = -1;
+  function updateStory(p) {
+    // hero
+    var h = seg(p, [.05, .10]);
+    hero.style.opacity = 1 - h;
+    hero.style.transform = 'translateY(' + (-h * 60) + 'px)';
+    hero.style.visibility = h >= 1 ? 'hidden' : 'visible';
+
+    // panels
+    panels.forEach(function (el) {
+      var v = vis(p, +el.dataset.a, +el.dataset.b);
+      el.style.opacity = v;
+      el.style.transform = 'translateY(' + ((1 - eo(v)) * 40) + 'px)';
+      el.classList.toggle('on', v > .5);
+    });
+
+    // counters
+    cBolts.textContent = Math.round(8 * seg(p, T.bolts));
+    var j = 0;
+    for (var i = 0; i < 3; i++) if (seg(p, T.cleat(i)) > .5) j += 2;
+    if (seg(p, T.arms) > .9) j += 2;
+    cJoints.textContent = j;
+    var fl = [seg(p, T.topClamps) > .6, seg(p, T.rods) > .8, seg(p, T.trap) > .8, seg(p, T.pipeClamps) > .6];
+    flow.forEach(function (el, i) { el.classList.toggle('on', fl[i]); });
+    var fin = finishAt(p);
+    fins.forEach(function (el) { el.classList.toggle('on', p >= T.finish[0] && el.dataset.f === fin); });
+
+    // stage index, ghost, dots
+    var idx = 0;
+    for (var k = 0; k < stageStarts.length; k++) if (p >= stageStarts[k] - .001) idx = k;
+    if (idx !== lastIdx) {
+      dots.forEach(function (d, k) { d.classList.toggle('on', k <= idx); d.classList.toggle('cur', k === idx); });
+      lastIdx = idx;
+    }
+    var gIdx = idx + 1;
+    var gt = idx === 4 ? fin : ghostText[gIdx];
+    if (ghost.textContent !== gt) ghost.textContent = gt;
+    var gv = 0;
+    if (idx >= 1 && idx <= 4) { var pa = panels[idx - 1]; gv = vis(p, +pa.dataset.a, +pa.dataset.b); }
+    ghost.style.opacity = gv;
+
+    // day → night
+    var n = eio(seg(p, T.night));
+    stage.style.backgroundColor = mix('#F3F5F9', '#0A1022', n);
+    stage.classList.toggle('is-night', n > .5);
+    $('.fx-stage-grid').style.opacity = .45 * (1 - n);
+  }
+
+  dots.forEach(function (d) {
+    d.addEventListener('click', function () {
+      var r = story.getBoundingClientRect();
+      var top = window.scrollY + r.top + fromStory(+d.dataset.p + .02) * (r.height - window.innerHeight);
+      window.scrollTo({ top: top, behavior: RM ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* ================= REVEALS ================= */
+  $$('[data-stagger]').forEach(function (par) {
+    Array.prototype.slice.call(par.children).forEach(function (c, i) { c.style.transitionDelay = (i % 8) * 70 + 'ms'; });
+  });
+  function countUp(el) {
+    var to = +el.dataset.to, t0 = performance.now(), d = RM ? 1 : 1400;
+    (function step(now) {
+      var t = clamp((now - t0) / d);
+      el.textContent = Math.round(to * eo(t));
+      if (t < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        $$('[data-to]').forEach(function (c) { if (e.target.contains(c) && !c.dataset.done) { c.dataset.done = 1; countUp(c); } });
+        io.unobserve(e.target);
+        // clear stagger delay after reveal so hover tilt is instant
+        setTimeout(function () { e.target.style.transitionDelay = ''; }, 1200);
+      });
+    }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+    $$('[data-r]').forEach(function (el) { io.observe(el); });
+  } else {
+    $$('[data-r]').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  // tilt
+  if (window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches && !RM) {
+    $$('[data-tilt]').forEach(function (el) {
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        el.style.setProperty('--ry', (x * 8).toFixed(2) + 'deg');
+        el.style.setProperty('--rx', (-y * 8).toFixed(2) + 'deg');
+      });
+      el.addEventListener('pointerleave', function () { el.style.setProperty('--rx', '0deg'); el.style.setProperty('--ry', '0deg'); });
+    });
+  }
+
+  /* ================= MANIFESTO WORDS ================= */
+  var words = $('#fx-words'), wordEls = [];
+  if (words) {
+    var accent = { 'foundation': 1, 'modern': 1, 'industry.': 1 };
+    words.innerHTML = words.textContent.trim().split(/\s+/).map(function (w) {
+      return '<span class="w' + (accent[w.toLowerCase()] ? ' acc' : '') + '">' + w + '</span>';
+    }).join(' ');
+    wordEls = Array.prototype.slice.call(words.querySelectorAll('.w'));
+  }
+  function updateWords() {
+    if (!wordEls.length) return;
+    var r = words.getBoundingClientRect(), vh = window.innerHeight;
+    if (r.bottom < -100 || r.top > vh + 100) return;
+    var pr = clamp((vh * .9 - r.top) / (vh * .55 + r.height * .5));
+    var n = Math.round(pr * wordEls.length);
+    wordEls.forEach(function (w, i) { w.classList.toggle('on', i < n); });
+  }
+
+  /* ================= PRODUCT FILTER ================= */
+  var chips = $$('.fx-filters button'), cards = $$('.fx-prod');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      chips.forEach(function (x) { x.classList.toggle('on', x === c); });
+      var f = c.dataset.filter;
+      cards.forEach(function (card) {
+        var show = f === 'all' || card.dataset.cat === f;
+        card.classList.toggle('is-hidden', !show);
+        if (show) { card.classList.add('in'); card.classList.remove('pop'); void card.offsetWidth; card.classList.add('pop'); }
+      });
+    });
+  });
+
+  /* ================= CONFIGURATOR (logic) ================= */
+  var cfg = { len: 18, spacing: 1.5, tiers: 2, mount: 'ceiling', finish: 'GI' };
+  var FIN_NAME = { MS: 'Mild steel', GI: 'Galvanised iron', ZAM: 'Zinc–aluminium–magnesium' };
+  var lenIn = $('#cfg-len'), spIn = $('#cfg-sp');
+  function fillRange(el) { el.style.setProperty('--v', ((el.value - el.min) / (el.max - el.min) * 100) + '%'); }
+  function fmt(n) { return (Math.round(n * 10) / 10).toString(); }
+  function setCfg() {
+    var n = Math.floor(cfg.len / cfg.spacing + 1e-6) + 1;
+    var width = 1.0, uprightH = 2.4;
+    var ceiling = cfg.mount === 'ceiling';
+    var channelM = n * cfg.tiers * width + (ceiling ? 0 : n * 2 * uprightH);
+    var a = n * 2, b = ceiling ? n * 2 : n * cfg.tiers * 2;
+    var trayM = cfg.len * (cfg.tiers === 1 ? 1 : cfg.tiers - 1), pipeClamps = n * (cfg.tiers === 1 ? 2 : 3);
+    $('#bom-tray').textContent = fmt(trayM);
+    $('#bom-pc').textContent = pipeClamps;
+    $('#cfg-len-v').textContent = cfg.len;
+    $('#cfg-sp-v').textContent = fmt(cfg.spacing);
+    $('#bom-sup').textContent = n;
+    $('#bom-ch').textContent = fmt(channelM);
+    $('#bom-a-l').textContent = ceiling ? 'Threaded rods' : 'Base plates';
+    $('#bom-b-l').textContent = ceiling ? 'Beam clamps' : 'Brackets';
+    $('#bom-a').textContent = a;
+    $('#bom-b').textContent = b;
+    $('#cfg-fin-v').textContent = cfg.finish;
+    $('#cfg-fin-name').textContent = FIN_NAME[cfg.finish];
+    $('#fx-cfg-chip').textContent = ceiling ? 'Ceiling-hung' : 'Floor-standing';
+    $('#fx-cfg-foot').textContent = cfg.len + ' m run · ' + n + ' supports · ' + cfg.tiers + (cfg.tiers > 1 ? ' tiers' : ' tier');
+    var body = [
+      'Hello Fixotech team,', '', 'I would like a quote for the following support run:',
+      '- Run length: ' + cfg.len + ' m', '- Support spacing: ' + fmt(cfg.spacing) + ' m', '- Tiers: ' + cfg.tiers,
+      '- Mounting: ' + (ceiling ? 'Ceiling-hung (beam clamp + threaded rod)' : 'Floor-standing (upright + base plate)'),
+      '- Finish: ' + cfg.finish + ' (' + FIN_NAME[cfg.finish] + ')', '',
+      'Indicative estimate: ' + n + ' supports, ~' + fmt(channelM) + ' m strut channel, ' + fmt(trayM) + ' m cable tray, ' + a + ' ' + $('#bom-a-l').textContent.toLowerCase() + ', ' + b + ' ' + $('#bom-b-l').textContent.toLowerCase() + ', ' + pipeClamps + ' pipe clamps.', '',
+      'Project / site details:', ''
+    ].join('\n');
+    $('#cfg-cta').href = 'mailto:sales@fixotech.in?subject=' + encodeURIComponent('Support run enquiry — ' + cfg.len + ' m, ' + cfg.finish) + '&body=' + encodeURIComponent(body);
+    S.config = { len: cfg.len, spacing: cfg.spacing, tiers: cfg.tiers, mount: cfg.mount, finish: cfg.finish, supports: n };
+    window.dispatchEvent(new CustomEvent('fx:config', { detail: S.config }));
+  }
+  if (lenIn) {
+    [lenIn, spIn].forEach(function (el) {
+      fillRange(el);
+      el.addEventListener('input', function () { fillRange(el); cfg.len = +lenIn.value; cfg.spacing = +spIn.value; setCfg(); });
+    });
+    [['#cfg-tiers', 'tiers', true], ['#cfg-mount', 'mount'], ['#cfg-fin', 'finish']].forEach(function (d) {
+      var btns = Array.prototype.slice.call($(d[0]).querySelectorAll('button'));
+      btns.forEach(function (bt) {
+        bt.addEventListener('click', function () {
+          btns.forEach(function (x) { x.classList.toggle('on', x === bt); });
+          cfg[d[1]] = d[2] ? +bt.dataset.v : bt.dataset.v;
+          setCfg();
+        });
+      });
+    });
+    setCfg();
+  }
+
+  /* ================= APPLICATIONS ================= */
+  var apps = $$('.fx-app'), scenes = $$('.fx-hotset'), tip = $('#fx-tip'), allHots = $$('.fx-hot'), curHot = null;
+  function prodCard(pid) { return document.getElementById('fx-p-' + pid); }
+  function hideTip() {
+    if (tip) tip.classList.remove('on');
+    curHot = null;
+    allHots.forEach(function (x) { x.classList.remove('act'); if (x._chip) x._chip.classList.remove('hl'); });
+  }
+  function placeTip() {
+    if (!curHot) return;
+    var l = parseFloat(curHot.style.left) || 50, t = parseFloat(curHot.style.top) || 50;
+    tip.style.left = l + '%'; tip.style.top = t + '%';
+    tip.style.transform = 'translate(' + (l < 28 ? '-10%' : l > 72 ? '-90%' : '-50%') + ',' + (t < 40 ? '26px' : 'calc(-100% - 26px)') + ')';
+  }
+  // the 3D view moves the markers every frame; keep the open card attached
+  S.followTip = function () { if (tip && tip.classList.contains('on')) placeTip(); };
+  function showTip(h) {
+    var card = prodCard(h.dataset.pid);
+    if (!card || !tip) return;
+    var im = tip.querySelector('img');
+    im.src = card.querySelector('img').src; im.alt = card.querySelector('h4').textContent;
+    tip.querySelector('b').textContent = card.querySelector('h4').textContent;
+    tip.querySelector('small').textContent = card.querySelector('p').textContent;
+    curHot = h; placeTip();
+    tip.dataset.pid = h.dataset.pid;
+    allHots.forEach(function (x) { x.classList.toggle('act', x === h); if (x._chip) x._chip.classList.toggle('hl', x === h); });
+    tip.classList.add('on');
+  }
+  scenes.forEach(function (sc, i) {
+    var chips = apps[i] && apps[i].querySelector('.chips');
+    Array.prototype.slice.call(sc.querySelectorAll('.fx-hot')).forEach(function (h, k) {
+      var card = prodCard(h.dataset.pid), name = card ? card.querySelector('h4').textContent : '';
+      h.style.setProperty('--i', k); h.textContent = k + 1; h.setAttribute('aria-label', name);
+      ['mouseenter', 'focus', 'click'].forEach(function (ev) { h.addEventListener(ev, function (e) { e.stopPropagation(); showTip(h); }); });
+      if (chips) {
+        var c = document.createElement('span');
+        c.className = 'fx-chip'; c.textContent = name;
+        c.addEventListener('mouseenter', function () { showTip(h); });
+        c.addEventListener('click', function (e) { e.stopPropagation(); showTip(h); });
+        chips.appendChild(c); h._chip = c;
+      }
+    });
+  });
+  apps.forEach(function (a, i) {
+    a.addEventListener('click', function () {
+      if (a.classList.contains('on')) return;
+      hideTip();
+      apps.forEach(function (x, k) { x.classList.toggle('on', k === i); x.setAttribute('aria-selected', k === i ? 'true' : 'false'); });
+      scenes.forEach(function (x, k) { x.classList.toggle('on', k === i); });
+      S.app = i;
+      window.dispatchEvent(new CustomEvent('fx:app', { detail: i }));
+    });
+  });
+  var appStage = $('.fx-apps-stage');
+  if (appStage) appStage.addEventListener('click', function (e) { if (!tip.contains(e.target) && !e.target.classList.contains('fx-hot')) hideTip(); });
+  if (tip) tip.querySelector('button').addEventListener('click', function () {
+    var card = prodCard(tip.dataset.pid);
+    if (!card) return;
+    var all = $('.fx-filters [data-filter="all"]');
+    if (all && !all.classList.contains('on')) all.click();
+    card.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' });
+    card.classList.remove('flash'); void card.offsetWidth; card.classList.add('flash');
+  });
+
+  /* ================= LOOP ================= */
+  var first = true;
+  function tick() {
+    readScroll();
+    if (first || RM) { S.p = S.target; first = false; }
+    else { S.p += (S.target - S.p) * .12; if (Math.abs(S.target - S.p) < 1e-5) S.p = S.target; }
+    var r = story.getBoundingClientRect();
+    if (r.bottom > -50 && r.top < window.innerHeight + 50) updateStory(S.p);
+    updateWords();
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+
+const root = document.getElementById('fx');
+const S = window.__fx;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const eo = t => 1 - Math.pow(1 - t, 3);
+const eio = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const back = t => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- textures ---------- */
+function canvasTex(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4;
+  return t;
+}
+// Fixotech channel: long obround punchings on the closed back face only (see product photo)
+function obround(g, cx, cy, w, h, color) {
+  const r = w / 2, x = cx - r, top = cy - h / 2;
+  g.fillStyle = color; g.beginPath();
+  g.moveTo(x, top + r); g.arc(cx, top + r, r, Math.PI, 0); g.lineTo(x + w, top + h - r); g.arc(cx, top + h - r, r, 0, Math.PI); g.closePath(); g.fill();
+}
+const SLOT_PITCH = .17, BRAND_LEN = 1.4;
+const SLOT_TEX = canvasTex(64, 128, (g, w, h) => {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  obround(g, w / 2, h / 2, 26, 77, '#8c939d');
+});
+const SLOT_ALPHA = canvasTex(64, 128, (g, w, h) => {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  obround(g, w / 2, h / 2, 22, 72, '#000');
+});
+SLOT_ALPHA.colorSpace = THREE.NoColorSpace;
+function drawBrand(g, w, h) {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  g.save(); g.translate(w / 2, h / 2); g.rotate(-Math.PI / 2);
+  g.font = '800 34px Inter, Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillStyle = '#6c737e'; g.fillText('FIXOTECH', 0, 2); g.restore();
+}
+const BRAND_TEX = canvasTex(64, 512, drawBrand);
+if (document.fonts) document.fonts.ready.then(() => { drawBrand(BRAND_TEX.image.getContext('2d'), 64, 512); BRAND_TEX.needsUpdate = true; });
+const TRAY_ALPHA = canvasTex(64, 64, (g, w, h) => {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  obround(g, 20, 32, 10, 30, '#000'); obround(g, 44, 32, 10, 30, '#000');
+});
+TRAY_ALPHA.colorSpace = THREE.NoColorSpace;
+const LED_TEX = canvasTex(128, 256, (g, w, h) => {
+  g.fillStyle = '#0d1426'; g.fillRect(0, 0, w, h);
+  for (let y = 6; y < h - 6; y += 14) {
+    g.fillStyle = '#18213a'; g.fillRect(8, y, w - 16, 11);
+    const n = 2 + Math.floor(Math.random() * 4);
+    for (let k = 0; k < n; k++) {
+      const r = Math.random();
+      g.fillStyle = r < .55 ? '#4fd1ff' : r < .9 ? '#6ee7a8' : '#ff5a4f';
+      g.fillRect(14 + k * 9, y + 4, 4, 3);
+    }
+    if (Math.random() < .5) { g.fillStyle = '#2c3a62'; g.fillRect(w - 50, y + 3, 34, 5); }
+  }
+});
+
+/* ---------- kit: shared materials + part builders ---------- */
+const FIN = {
+  GI: { c: new THREE.Color('#d3d9e1'), m: .78, r: .3 },
+  MS: { c: new THREE.Color('#5f646d'), m: .45, r: .58 },
+  ZAM: { c: new THREE.Color('#a2acb8'), m: .55, r: .62 }
+};
+function makeKit() {
+  const steel = map => new THREE.MeshStandardMaterial({ color: FIN.GI.c.clone(), metalness: FIN.GI.m, roughness: FIN.GI.r, map });
+  return {
+    slot: Object.assign(steel(SLOT_TEX), { alphaMap: SLOT_ALPHA, alphaTest: .5 }),
+    tray: Object.assign(steel(null), { alphaMap: TRAY_ALPHA, alphaTest: .5, side: THREE.DoubleSide }),
+    brand: steel(BRAND_TEX), plain: steel(null),
+    dark: new THREE.MeshStandardMaterial({ color: '#3a404a', metalness: .6, roughness: .45 }),
+    rod: new THREE.MeshStandardMaterial({ color: '#8d949e', metalness: .85, roughness: .32 }),
+    beam: new THREE.MeshStandardMaterial({ color: '#33415f', metalness: .35, roughness: .55 }),
+    red: new THREE.MeshStandardMaterial({ color: '#C6211E', metalness: .2, roughness: .45 }),
+    navy: new THREE.MeshStandardMaterial({ color: '#2E4A88', metalness: .25, roughness: .5 }),
+    white: new THREE.MeshStandardMaterial({ color: '#eef1f5', metalness: 0, roughness: .9 }),
+    cables: ['#1d2433', '#C6211E', '#2E4A88', '#e5e8ee'].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: .7 }))
+  };
+}
+function setFinish(kit, c, m, r) {
+  for (const mat of [kit.slot, kit.tray, kit.brand, kit.plain]) { mat.color.copy(c); mat.metalness = m; mat.roughness = r; }
+}
+const W = .14;
+function mesh(geo, mat) { const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.receiveShadow = true; return m; }
+// C-profile built from thin plates: slotted back, plain sides (one embossed FIXOTECH), in-turned lips
+const CT = .009, LIP = .034, LIPD = .028, chCache = new Map();
+function channelGeo(len) {
+  const key = len.toFixed(3);
+  if (chCache.has(key)) return chCache.get(key);
+  const h = W / 2, sv = len / SLOT_PITCH, bv = len / BRAND_LEN, Z6 = [0, 0, 0, 0, 0, 0];
+  // [size x, size z, x, z, material per face (px,nx,py,ny,pz,nz), v-repeat per face]
+  const parts = [
+    [W, CT, 0, -h + CT / 2, [0, 0, 0, 0, 1, 1], [1, 1, 1, 1, sv, sv]],
+    [CT, W, -h + CT / 2, 0, Z6],
+    [CT, W, h - CT / 2, 0, [2, 0, 0, 0, 0, 0], [bv, 1, 1, 1, 1, 1]],
+    [LIP, CT, -h + LIP / 2, h - CT / 2, Z6],
+    [LIP, CT, h - LIP / 2, h - CT / 2, Z6],
+    [CT, LIPD, -h + LIP - CT / 2, h - CT - LIPD / 2, Z6],
+    [CT, LIPD, h - LIP + CT / 2, h - CT - LIPD / 2, Z6]
+  ];
+  const pos = [], nor = [], uv = [], byMat = [[], [], []];
+  let off = 0;
+  for (const [sx, sz, x, z, mats, vs] of parts) {
+    const b = new THREE.BoxGeometry(sx, len, sz); b.translate(x, len / 2, z);
+    const Pa = b.attributes.position, Na = b.attributes.normal, Ua = b.attributes.uv, I = b.index;
+    for (let i = 0; i < Pa.count; i++) {
+      pos.push(Pa.getX(i), Pa.getY(i), Pa.getZ(i)); nor.push(Na.getX(i), Na.getY(i), Na.getZ(i));
+      uv.push(Ua.getX(i), Ua.getY(i) * (vs ? vs[i >> 2] : 1));
+    }
+    for (const gr of b.groups) for (let k = gr.start; k < gr.start + gr.count; k++) byMat[mats[gr.materialIndex]].push(I.getX(k) + off);
+    off += Pa.count; b.dispose();
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  const idx = []; let start = 0;
+  byMat.forEach((list, m) => { if (!list.length) return; for (const v of list) idx.push(v); g.addGroup(start, list.length, m); start += list.length; });
+  g.setIndex(idx); g.userData.shared = true;
+  chCache.set(key, g); return g;
+}
+function channel(kit, len) { return mesh(channelGeo(len), [kit.plain, kit.slot, kit.brand]); }
+// horizontal channel along +x, lips facing up (how trapezes and frames are fitted)
+function hChannel(kit, len) { const m = channel(kit, len); m.rotation.set(-Math.PI / 2, 0, -Math.PI / 2); return m; }
+// vertical channel with the punched back facing the viewer
+function upright(kit, len) { const m = channel(kit, len); m.rotation.y = Math.PI; return m; }
+function cableTray(kit, width, len, cables) {
+  const g = new THREE.Group();
+  const bg = new THREE.BoxGeometry(width, .014, len);
+  const uv = bg.attributes.uv;
+  for (let i = 8; i < 16; i++) uv.setXY(i, uv.getX(i) * width / .12, uv.getY(i) * len / .12);
+  const base = mesh(bg, kit.tray); base.position.y = .007; g.add(base);
+  for (const sx of [-1, 1]) {
+    const side = mesh(new THREE.BoxGeometry(.014, .12, len), kit.plain); side.position.set(sx * width / 2, .06, 0); g.add(side);
+    const lip = mesh(new THREE.BoxGeometry(.04, .012, len), kit.plain); lip.position.set(sx * (width / 2 - .02), .12, 0); g.add(lip);
+  }
+  for (let i = 0; i < cables; i++) {
+    const c = pipe(kit.cables[i % kit.cables.length], .03, len);
+    c.position.set((i - (cables - 1) / 2) * Math.min(.12, width * .7 / cables), .046, 0); g.add(c);
+  }
+  return g;
+}
+function iBeam(kit, len) {
+  const g = new THREE.Group();
+  const f1 = mesh(new THREE.BoxGeometry(.36, .035, len), kit.beam); f1.position.y = .0175;
+  const web = mesh(new THREE.BoxGeometry(.03, .33, len), kit.beam); web.position.y = .2;
+  const f2 = mesh(new THREE.BoxGeometry(.36, .035, len), kit.beam); f2.position.y = .3825;
+  g.add(f1, web, f2); return g;
+}
+function basePlate(kit) {
+  const g = new THREE.Group();
+  const p = mesh(new THREE.BoxGeometry(.46, .035, .46), kit.plain); p.position.y = .0175;
+  const s = mesh(new THREE.BoxGeometry(.22, .12, .22), kit.plain); s.position.y = .095;
+  g.add(p, s); return g;
+}
+function bolt(kit) { return mesh(new THREE.CylinderGeometry(.028, .028, .05, 6), kit.dark); }
+function clampBlock(kit) { return mesh(new THREE.BoxGeometry(.26, .09, .18), kit.dark); }
+function rod(kit, len) { const g = new THREE.CylinderGeometry(.022, .022, len, 8); g.translate(0, -len / 2, 0); return mesh(g, kit.rod); }
+function nut(kit) { return mesh(new THREE.CylinderGeometry(.045, .045, .04, 6), kit.dark); }
+function pipe(mat, r, len) { const g = new THREE.CylinderGeometry(r, r, len, 28); g.rotateX(Math.PI / 2); return mesh(g, mat); }
+function ring(kit, r) { return mesh(new THREE.TorusGeometry(r + .022, .018, 8, 28), kit.plain); }
+function cleat(kit) {
+  const g = new THREE.Group();
+  g.add(mesh(new THREE.BoxGeometry(.24, .24, .016), kit.plain));
+  for (const [x, y] of [[-.06, .06], [.06, -.06]]) { const b = mesh(new THREE.CylinderGeometry(.026, .026, .04, 6), kit.dark); b.rotation.x = Math.PI / 2; b.position.set(x, y, .02); g.add(b); }
+  return g;
+}
+
+/* ---------- the hero assembly ---------- */
+const X = 1.5, UH = 3.65, TZ = 2.2, TIERS = [1.0, 1.9, 2.8], RUN = 8;
+const PIPES = [{ x: -.95, r: .13, m: 'red' }, { x: -.35, r: .09, m: 'navy' }, { x: .45, r: .17, m: 'white' }, { x: 1.1, r: .07, m: 'rod' }];
+function buildAssembly(kit) {
+  const g = new THREE.Group();
+  const P = { plates: [], bolts: [], uprights: [], tiers: [], cleats: [], arms: [], beams: [], clamps: [], rods: [], trap: [], nuts: [], pipes: [], rings: [], tray: [], conduits: [], straps: [] };
+  const add = (arr, o) => { o.userData.base = o.position.clone(); arr.push(o); g.add(o); return o; };
+
+  for (const sx of [-1, 1]) {
+    const pl = basePlate(kit); pl.position.set(sx * X, 0, 0); add(P.plates, pl);
+    for (const [bx, bz] of [[-.16, -.16], [.16, -.16], [-.16, .16], [.16, .16]]) { const b = bolt(kit); b.position.set(sx * X + bx, .06, bz); add(P.bolts, b); }
+    const up = upright(kit, UH); up.position.set(sx * X, 0, 0); add(P.uprights, up);
+    const arm = channel(kit, .75); arm.rotation.z = -sx * Math.PI / 2; arm.position.set(sx * (X + W / 2), 2.35, 0); add(P.arms, arm);
+    const bm = iBeam(kit, RUN); bm.position.set(sx * X, UH, 0); add(P.beams, bm);
+    const cb = clampBlock(kit); cb.position.set(sx * X, UH + .01, 0); add(P.clamps, cb);
+    for (const sz of [-1, 1]) {
+      const c = clampBlock(kit); c.position.set(sx * X, UH + .01, sz * TZ); add(P.clamps, c);
+      const r = rod(kit, UH - 1.78); r.position.set(sx * X, UH, sz * TZ); add(P.rods, r);
+    }
+  }
+  TIERS.forEach((y, i) => {
+    const t = hChannel(kit, 3.5); t.position.set(-1.75, y, W); t.userData.tier = i; add(P.tiers, t);
+    for (const sx of [-1, 1]) { const c = cleat(kit); c.position.set(sx * X, y, W + W / 2 + .01); c.userData.tier = i; add(P.cleats, c); }
+  });
+  for (const sz of [-1, 1]) for (const y of [2.8, 1.9]) {
+    const t = hChannel(kit, 3.5); t.position.set(-1.75, y, sz * TZ); add(P.trap, t);
+    for (const sx of [-1, 1]) { const n = nut(kit); n.position.set(sx * X, y - .09, sz * TZ); add(P.nuts, n); }
+  }
+  const top = 2.8 + W / 2;
+  PIPES.forEach((d, i) => {
+    const p = pipe(kit[d.m], d.r, RUN); p.position.set(d.x, top + d.r, 0); p.userData.i = i; add(P.pipes, p);
+    for (const z of [W, -TZ, TZ]) { const r = ring(kit, d.r); r.position.set(d.x, top + d.r, z); add(P.rings, r); }
+  });
+  // cable tray on middle tier
+  const ty = 1.9 + W / 2;
+  const tray = cableTray(kit, 1.3, RUN, 6); tray.position.set(.2, ty, 0);
+  add(P.tray, tray);
+  // conduits on bottom tier
+  const cy = 1.0 + W / 2;
+  [-1.0, -.78, -.56].forEach(x => {
+    const c = pipe(kit.rod, .045, RUN); c.position.set(x, cy + .045, 0); add(P.conduits, c);
+    const s = mesh(new THREE.TorusGeometry(.056, .009, 6, 16, Math.PI), kit.plain); s.position.set(x, cy + .045, W); add(P.straps, s);
+  });
+  return { group: g, P };
+}
+function toWire(group, mat) {
+  const meshes = [];
+  group.traverse(o => { if (o.isMesh) meshes.push(o); });
+  for (const m of meshes) {
+    const l = new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry, 25), mat);
+    l.position.copy(m.position); l.rotation.copy(m.rotation); l.scale.copy(m.scale);
+    m.parent.add(l); m.parent.remove(m);
+  }
+  return group;
+}
+function lights(scene) {
+  const hemi = new THREE.HemisphereLight('#ffffff', '#aeb8cc', 1.7);
+  const dir = new THREE.DirectionalLight('#ffffff', 2.4);
+  dir.position.set(6, 11, 7); dir.castShadow = true;
+  dir.shadow.mapSize.set(2048, 2048);
+  Object.assign(dir.shadow.camera, { left: -9, right: 9, top: 9, bottom: -9, near: 1, far: 40 });
+  dir.shadow.bias = -.0004; dir.shadow.normalBias = .02;
+  const fill = new THREE.DirectionalLight('#dfe6ff', .7); fill.position.set(-8, 4, -3);
+  scene.add(hemi, dir, fill);
+  return { hemi, dir, fill };
+}
+// soft studio reflections so the zinc/steel reads as metal (no external HDR needed)
+function studioEnv(renderer) {
+  const env = new THREE.Scene();
+  const room = new THREE.Mesh(new THREE.BoxGeometry(30, 14, 30), new THREE.MeshBasicMaterial({ color: '#8f99ab', side: THREE.BackSide }));
+  room.position.y = 5; env.add(room);
+  const panel = (w, h, c, x, y, z, ry, rx) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide }));
+    m.position.set(x, y, z); m.rotation.set(rx || 0, ry || 0, 0); env.add(m);
+  };
+  panel(14, 3, '#ffffff', 0, 11.5, 0, 0, Math.PI / 2);
+  panel(6, 8, '#f4f7ff', -14, 6, 0, Math.PI / 2);
+  panel(6, 8, '#dfe6f5', 14, 5, 4, -Math.PI / 2);
+  panel(10, 4, '#e8eefc', 0, 5, -14.5, 0);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshBasicMaterial({ color: '#5d6678' }));
+  floor.rotation.x = -Math.PI / 2; floor.position.y = -1.9; env.add(floor);
+  const pm = new THREE.PMREMGenerator(renderer);
+  const tex = pm.fromScene(env, .04).texture;
+  pm.dispose();
+  return tex;
+}
+function makeRenderer(canvas) {
+  const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  r.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  r.setClearColor(0x000000, 0);
+  r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+  r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
+  return r;
+}
+function whenVisible(el, cb) {
+  const io = new IntersectionObserver(es => es.forEach(e => cb(e.isIntersecting)), { rootMargin: '100px' });
+  io.observe(el);
+}
+
+/* =============== STORY SCENE =============== */
+function initStory() {
+  const canvas = document.getElementById('fx-canvas');
+  const stage = document.getElementById('fx-stage');
+  const story = document.getElementById('fx-story');
+  if (!canvas || !S) return;
+  const T = S.T, seg = S.seg;
+  const renderer = makeRenderer(canvas);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, .1, 200);
+  const L = lights(scene);
+  const kit = makeKit();
+  scene.environment = studioEnv(renderer);
+  scene.fog = new THREE.Fog('#F3F5F9', 14, 34);
+  const fogDay = new THREE.Color('#F3F5F9'), fogNight = new THREE.Color('#0A1022');
+
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), new THREE.ShadowMaterial({ opacity: .14 }));
+  ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+  const grid = new THREE.GridHelper(80, 80, 0xffffff, 0xffffff);
+  grid.material.transparent = true; grid.material.opacity = .22; grid.material.color.set('#2E4A88'); grid.position.y = .002;
+  scene.add(grid);
+
+  const { group: asm, P } = buildAssembly(kit);
+  scene.add(asm);
+  const wireMat = new THREE.LineBasicMaterial({ color: '#3D63C9', transparent: true, opacity: .9 });
+  const wire = toWire(buildAssembly(kit).group, wireMat);
+  scene.add(wire);
+
+  // corridor clones for the finale
+  const clones = [];
+  for (const z of [-8, -16, -24, -32, 8]) {
+    const c = buildAssembly(kit).group; c.position.z = z; c.visible = false; scene.add(c); clones.push(c);
+  }
+  // server racks
+  const ledMat = new THREE.MeshStandardMaterial({ map: LED_TEX, emissiveMap: LED_TEX, emissive: '#ffffff', emissiveIntensity: 0, roughness: .6, metalness: .2 });
+  const rackDark = new THREE.MeshStandardMaterial({ color: '#141b2e', roughness: .7, metalness: .3 });
+  const rackGeo = new THREE.BoxGeometry(.7, 2.1, .58); rackGeo.translate(0, 1.05, 0);
+  const rackZs = []; for (let z = 4.2; z > -36; z -= .62) rackZs.push(z);
+  const racks = new THREE.InstancedMesh(rackGeo, [ledMat, ledMat, rackDark, rackDark, rackDark, rackDark], rackZs.length * 2);
+  racks.castShadow = true; racks.receiveShadow = true; racks.visible = false;
+  scene.add(racks);
+  const dummy = new THREE.Object3D();
+  const rackInfo = [];
+  for (const sx of [-1, 1]) rackZs.forEach(z => rackInfo.push({ x: sx * 3.4, z, d: clamp((4.2 - z) / 40) }));
+
+  // camera keyframes
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const K = [
+    { p: .00, pos: V(7, 3.6, 10.5), tgt: V(0, 2.0, 0), sh: 0 },
+    { p: .10, pos: V(.6, 2.7, 12.5), tgt: V(0, 2.0, 0), sh: 0 },
+    { p: .20, pos: V(.6, 2.7, 12.5), tgt: V(0, 2.0, 0), sh: 0 },
+    { p: .27, pos: V(4.2, 1.5, 5.8), tgt: V(0, .9, 0), sh: .18 },
+    { p: .36, pos: V(5.2, 2.6, 8.2), tgt: V(0, 1.7, 0), sh: .18 },
+    { p: .44, pos: V(-6.2, 3.3, 8.6), tgt: V(0, 1.9, 0), sh: .2 },
+    { p: .52, pos: V(-7.0, 3.2, 8.4), tgt: V(0, 2.1, 0), sh: .2 },
+    { p: .60, pos: V(7.8, 2.6, 9.2), tgt: V(0, 2.5, 0), sh: .22 },
+    { p: .68, pos: V(8.8, 3.2, 8.4), tgt: V(0, 2.2, -.4), sh: .22 },
+    { p: .75, pos: V(1.4, 3.6, 13.5), tgt: V(0, 2.0, 0), sh: .22 },
+    { p: .82, pos: V(-9.0, 3.8, 8.8), tgt: V(0, 2.0, 0), sh: .22 },
+    { p: .92, pos: V(7.5, 8.0, 15), tgt: V(0, 1.0, -10), sh: .26 },
+    { p: 1.0, pos: V(5.5, 6.6, 12.5), tgt: V(0, 1.2, -16), sh: .26 }
+  ];
+  const cPos = new THREE.Vector3(), cTgt = new THREE.Vector3(), tmp = new THREE.Vector3();
+
+  let W_ = 1, H_ = 1;
+  function resize() {
+    W_ = stage.clientWidth; H_ = stage.clientHeight;
+    renderer.setSize(W_, H_, false);
+    camera.aspect = W_ / H_; camera.updateProjectionMatrix();
+  }
+  new ResizeObserver(resize).observe(stage); resize();
+
+  const setPos = (o, dx = 0, dy = 0, dz = 0) => o.position.set(o.userData.base.x + dx, o.userData.base.y + dy, o.userData.base.z + dz);
+  const show = (o, t) => { o.visible = t > .001; };
+  const pop = (o, t) => { o.scale.setScalar(Math.max(.001, back(t))); show(o, t); };
+  const colA = new THREE.Color(), colB = new THREE.Color(), dayGrid = new THREE.Color('#2E4A88'), nightGrid = new THREE.Color('#4f74e0');
+  const FSEQ = ['GI', 'MS', 'ZAM', 'GI'];
+
+  function apply(p, time) {
+    // blueprint wire → solid
+    const wf = seg(p, [.20, .25]);
+    wireMat.opacity = .9 * (1 - wf); wire.visible = wf < 1;
+
+    P.plates.forEach((o, i) => { const t = eo(seg(p, [T.plates[0] + i * .012, T.plates[1] + i * .012])); setPos(o, 0, (1 - t) * 3, 0); show(o, t); });
+    P.bolts.forEach((o, i) => { const t = eo(seg(p, [T.bolts[0] + (i % 4) * .007, T.bolts[0] + (i % 4) * .007 + .02])); setPos(o, 0, (1 - t) * .7, 0); show(o, t); });
+    P.uprights.forEach(o => { const t = eio(seg(p, T.uprights)); o.scale.y = Math.max(.001, t); show(o, t); });
+    P.tiers.forEach(o => { const i = o.userData.tier, t = eo(seg(p, T.tier(i))); setPos(o, (i % 2 ? 1 : -1) * (1 - t) * 8, 0, 0); show(o, t); });
+    P.cleats.forEach(o => pop(o, seg(p, T.cleat(o.userData.tier))));
+    P.arms.forEach(o => { const t = eo(seg(p, T.arms)); o.scale.y = Math.max(.001, t); show(o, t); });
+    P.beams.forEach(o => { const t = eo(seg(p, T.beams)); setPos(o, 0, (1 - t) * 4.5, 0); show(o, t); });
+    P.clamps.forEach(o => pop(o, seg(p, T.topClamps)));
+    P.rods.forEach(o => { const t = eio(seg(p, T.rods)); o.scale.y = Math.max(.001, t); show(o, t); });
+    P.trap.forEach((o, i) => { const t = eo(seg(p, [T.trap[0] + (i % 2) * .008, T.trap[1]])); setPos(o, (i % 2 ? 1 : -1) * (1 - t) * 7, 0, 0); show(o, t); });
+    P.nuts.forEach(o => pop(o, seg(p, [T.trap[1] - .01, T.trap[1] + .01])));
+    P.pipes.forEach(o => { const t = eo(seg(p, T.pipes(o.userData.i))); setPos(o, 0, 0, -(1 - t) * 16); show(o, t); });
+    P.rings.forEach(o => pop(o, seg(p, T.pipeClamps)));
+    P.tray.forEach(o => { const t = eo(seg(p, T.tray)); setPos(o, 0, 0, (1 - t) * 16); show(o, t); });
+    P.conduits.forEach((o, i) => { const t = eo(seg(p, [T.conduits[0] + i * .006, T.conduits[1]])); setPos(o, 0, 0, -(1 - t) * 16); show(o, t); });
+    P.straps.forEach(o => pop(o, seg(p, [T.conduits[1] - .005, T.conduits[1] + .012])));
+
+    // finish swap GI → MS → ZAM → GI
+    const f = seg(p, T.finish) * 3, k = Math.min(2, Math.floor(f)), ft = eio(clamp((f - k) / .35));
+    const A = FIN[FSEQ[k]], B = FIN[FSEQ[k + 1]];
+    colA.copy(A.c).lerp(B.c, ft);
+    setFinish(kit, colA, lerp(A.m, B.m, ft), lerp(A.r, B.r, ft));
+
+    // night + corridor
+    const n = eio(seg(p, T.night));
+    L.hemi.intensity = lerp(1.7, .28, n); L.dir.intensity = lerp(2.4, .7, n); L.fill.intensity = lerp(.7, .5, n);
+    L.dir.color.set('#ffffff').lerp(colB.set('#9fb4ff'), n);
+    grid.material.color.copy(dayGrid).lerp(nightGrid, n); grid.material.opacity = lerp(.16, .3, n);
+    scene.fog.color.copy(fogDay).lerp(fogNight, n);
+    scene.fog.far = lerp(34, 60, n);
+    scene.environmentIntensity !== undefined && (scene.environmentIntensity = lerp(1, .35, n));
+    ground.material.opacity = lerp(.14, .32, n);
+    clones.forEach((c, i) => {
+      const t = eo(seg(p, [T.clones[0] + i * .018, T.clones[0] + .05 + i * .018]));
+      c.scale.set(1, Math.max(.001, t), 1); show(c, t);
+    });
+    const rs = seg(p, [T.racks[0] - .01, T.racks[1]]);
+    racks.visible = rs > 0;
+    if (racks.visible) {
+      rackInfo.forEach((r, i) => {
+        const t = eo(seg(p, [T.racks[0] + r.d * .07, T.racks[0] + r.d * .07 + .04]));
+        dummy.position.set(r.x, 0, r.z); dummy.scale.set(1, Math.max(.001, t), 1); dummy.updateMatrix();
+        racks.setMatrixAt(i, dummy.matrix);
+      });
+      racks.instanceMatrix.needsUpdate = true;
+    }
+    ledMat.emissiveIntensity = 2.2 * seg(p, T.leds) * (RM ? 1 : .85 + .15 * Math.sin(time * 3));
+  }
+
+  function placeCamera(p, time) {
+    let i = 0; while (i < K.length - 2 && p > K[i + 1].p) i++;
+    const a = K[i], b = K[i + 1], t = eio(clamp((p - a.p) / (b.p - a.p)));
+    cPos.lerpVectors(a.pos, b.pos, t); cTgt.lerpVectors(a.tgt, b.tgt, t);
+    let sh = lerp(a.sh, b.sh, t);
+    // idle orbit on the hero
+    const idle = RM ? 0 : (1 - seg(p, [.04, .1])) * Math.sin(time * .28) * .35;
+    if (idle) { tmp.subVectors(cPos, cTgt).applyAxisAngle(THREE.Object3D.DEFAULT_UP, idle); cPos.copy(cTgt).add(tmp); }
+    // portrait screens: pull back, centre, lift the object above the text card
+    const aspect = W_ / H_;
+    if (aspect < .9) {
+      const k = lerp(1.0, 1.55, clamp((.9 - aspect) / .45));
+      tmp.subVectors(cPos, cTgt).multiplyScalar(k); cPos.copy(cTgt).add(tmp);
+      cTgt.y -= .5; sh = 0;
+    }
+    camera.position.copy(cPos); camera.lookAt(cTgt);
+    camera.setViewOffset(W_, H_, -sh * W_, 0, W_, H_);
+  }
+
+  let visible = true;
+  whenVisible(story, v => { visible = v; });
+  function frame(now) {
+    requestAnimationFrame(frame);
+    if (!visible) return;
+    const time = now / 1000, p = S.p;
+    apply(p, time);
+    placeCamera(p, time);
+    renderer.render(scene, camera);
+  }
+  requestAnimationFrame(frame);
+}
+
+/* =============== CONFIGURATOR PREVIEW =============== */
+function initConfig() {
+  const canvas = document.getElementById('fx-cfg-canvas');
+  if (!canvas) return;
+  const view = canvas.parentElement;
+  const renderer = makeRenderer(canvas);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(30, 1, .1, 200);
+  const L = lights(scene);
+  L.hemi.intensity = 1.2; L.hemi.groundColor.set('#30406a');
+  const kit = makeKit();
+  scene.environment = studioEnv(renderer);
+  scene.fog = new THREE.Fog('#0f1834', 14, 40);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.ShadowMaterial({ opacity: .35 }));
+  ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+  const grid = new THREE.GridHelper(60, 60, 0xffffff, 0xffffff);
+  grid.material.transparent = true; grid.material.opacity = .18; grid.material.color.set('#5b7fe6'); scene.add(grid);
+
+  let run = new THREE.Group(); scene.add(run);
+  let dist = 9, fitY = 1.6, built = null;
+  const finTarget = { c: FIN.GI.c.clone(), m: FIN.GI.m, r: FIN.GI.r }, finNow = { c: FIN.GI.c.clone(), m: FIN.GI.m, r: FIN.GI.r };
+
+  function build(c) {
+    if (!c) return;
+    const f = FIN[c.finish]; finTarget.c.copy(f.c); finTarget.m = f.m; finTarget.r = f.r;
+    const key = [c.supports, c.tiers, c.mount].join('|');
+    if (key === built) return; built = key;
+    scene.remove(run);
+    run.traverse(o => { if (o.geometry && !o.geometry.userData.shared) o.geometry.dispose(); });
+    run = new THREE.Group();
+    const n = Math.min(c.supports, 12), sp = 1.5, len = (n - 1) * sp, z0 = -len / 2, hx = .85, half = 1.0;
+    const ceiling = c.mount === 'ceiling';
+    const ys = (ceiling ? [2.3, 1.7, 1.1] : [2.2, 1.5, .8]).slice(0, c.tiers);
+    const topY = Math.max(...ys) + W / 2, lowY = Math.min(...ys);
+    if (ceiling) for (const sx of [-1, 1]) { const b = iBeam(kit, len + 2); b.position.set(sx * hx, 3.1, 0); run.add(b); }
+    for (let i = 0; i < n; i++) {
+      const z = z0 + i * sp;
+      for (const sx of [-1, 1]) {
+        if (ceiling) {
+          const cb = clampBlock(kit); cb.position.set(sx * hx, 3.11, z); run.add(cb);
+          const r = rod(kit, 3.1 - lowY + .12); r.position.set(sx * hx, 3.1, z); run.add(r);
+          for (const y of ys) { const nt = nut(kit); nt.position.set(sx * hx, y - .09, z); run.add(nt); }
+        } else {
+          const pl = basePlate(kit); pl.position.set(sx * hx, 0, z); run.add(pl);
+          const up = upright(kit, 2.6); up.position.set(sx * hx, 0, z); run.add(up);
+          for (const y of ys) { const cl = cleat(kit); cl.position.set(sx * hx, y, z + W + W / 2 + .01); run.add(cl); }
+        }
+      }
+      for (const y of ys) { const t = hChannel(kit, half * 2); t.position.set(-half, y, ceiling ? z : z + W); run.add(t); }
+    }
+    const pl = len + 1.4, pz = ceiling ? 0 : W;
+    // top tier: pipes with a clamp at every support (single tier shares it with a cable tray)
+    const pipesDef = c.tiers === 1
+      ? [{ x: -.62, r: .11, m: 'red' }, { x: -.28, r: .08, m: 'navy' }]
+      : [{ x: -.45, r: .12, m: 'red' }, { x: .05, r: .09, m: 'navy' }, { x: .5, r: .14, m: 'white' }];
+    pipesDef.forEach(d => {
+      const p = pipe(kit[d.m], d.r, pl); p.position.set(d.x, topY + d.r, pz); run.add(p);
+      for (let i = 0; i < n; i++) { const r = ring(kit, d.r); r.position.set(d.x, topY + d.r, z0 + i * sp + pz); run.add(r); }
+    });
+    // cable trays: beside the pipes on a single tier, otherwise on every lower tier
+    const trays = c.tiers === 1 ? [{ y: ys[0], x: .42, w: .9, k: 4 }] : ys.slice(1).map(y => ({ y, x: 0, w: 1.5, k: 6 }));
+    trays.forEach(t => { const tr = cableTray(kit, t.w, pl, t.k); tr.position.set(t.x, t.y + W / 2, pz); run.add(tr); });
+    scene.add(run);
+    dist = 7 + len * .62; fitY = 1.5;
+    // pop-in
+    run.scale.set(1, .001, 1); run.userData.t0 = performance.now();
+  }
+
+  let W_ = 1, H_ = 1;
+  function resize() { W_ = view.clientWidth; H_ = view.clientHeight; renderer.setSize(W_, H_, false); camera.aspect = W_ / H_; camera.updateProjectionMatrix(); }
+  new ResizeObserver(resize).observe(view); resize();
+
+  let yaw = .75, pitch = .32, drag = null, vel = 0;
+  canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, yaw, pitch }; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const ny = drag.yaw - (e.clientX - drag.x) * .008;
+    vel = ny - yaw; yaw = ny;
+    pitch = clamp(drag.pitch + (e.clientY - drag.y) * .004, .08, .9);
+  });
+  const end = () => { drag = null; };
+  canvas.addEventListener('pointerup', end); canvas.addEventListener('pointercancel', end);
+
+  window.addEventListener('fx:config', e => build(e.detail));
+  build(S && S.config);
+
+  let visible = false, last = performance.now();
+  whenVisible(view, v => { visible = v; });
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    if (!visible) return;
+    if (!drag) { vel *= .94; yaw += vel + (RM ? 0 : dt * .12); }
+    const k = 1 - Math.pow(.001, dt);
+    finNow.c.lerp(finTarget.c, k); finNow.m = lerp(finNow.m, finTarget.m, k); finNow.r = lerp(finNow.r, finTarget.r, k);
+    setFinish(kit, finNow.c, finNow.m, finNow.r);
+    if (run.userData.t0) { const t = clamp((now - run.userData.t0) / 700); run.scale.y = Math.max(.001, RM ? 1 : back(t)); }
+    camera.position.set(Math.sin(yaw) * Math.cos(pitch) * dist, fitY + Math.sin(pitch) * dist, Math.cos(yaw) * Math.cos(pitch) * dist);
+    camera.lookAt(0, fitY, 0);
+    renderer.render(scene, camera);
+  }
+  requestAnimationFrame(frame);
+}
+
+/* =============== APPLICATIONS — live 3D scenes =============== */
+const AV = (x, y, z) => new THREE.Vector3(x, y, z);
+const PANEL_TEX = canvasTex(128, 128, (g, w, h) => {
+  const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#22396d'); gr.addColorStop(1, '#0f1c3a');
+  g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  g.strokeStyle = 'rgba(170,195,255,.38)'; g.lineWidth = 1.4;
+  for (let i = 1; i < 6; i++) { g.beginPath(); g.moveTo(i * w / 6, 0); g.lineTo(i * w / 6, h); g.stroke(); }
+  for (let j = 1; j < 10; j++) { g.beginPath(); g.moveTo(0, j * h / 10); g.lineTo(w, j * h / 10); g.stroke(); }
+  g.strokeStyle = '#c7ccd3'; g.lineWidth = 6; g.strokeRect(0, 0, w, h);
+});
+function box(w, h, d, mat) { return mesh(new THREE.BoxGeometry(w, h, d), mat); }
+function pipeX(mat, r, len) { const g = new THREE.CylinderGeometry(r, r, len, 24); g.rotateZ(Math.PI / 2); return mesh(g, mat); }
+function ringX(kit, r) { const m = ring(kit, r); m.rotation.y = Math.PI / 2; return m; }
+function zChannel(kit, len) { const g = new THREE.Group(); g.add(hChannel(kit, len)); g.rotation.y = -Math.PI / 2; return g; } // along +z, lips up
+function xBeam(kit, len) { const g = iBeam(kit, len); g.rotation.y = Math.PI / 2; return g; }
+const Y_UP = new THREE.Vector3(0, 1, 0);
+function between(a, b, s, mat) {
+  const d = new THREE.Vector3().subVectors(b, a), len = d.length();
+  const m = box(s, len, s, mat);
+  m.position.copy(a).addScaledVector(d, .5);
+  m.quaternion.setFromUnitVectors(Y_UP, d.normalize());
+  return m;
+}
+
+// 01 · Data centre hall: two rack rows, trapeze-hung trays + fibre raceway, wall cantilevers
+function sceneDC(kit, M) {
+  const g = new THREE.Group();
+  const rackGeo = new THREE.BoxGeometry(.9, 2.1, .6); rackGeo.translate(0, 1.05, 0);
+  for (const sx of [-1, 1]) for (let i = 0; i < 7; i++) {
+    const mats = sx < 0 ? [M.rackFace, M.rack, M.rack, M.rack, M.rack, M.rack] : [M.rack, M.rackFace, M.rack, M.rack, M.rack, M.rack];
+    const r = mesh(rackGeo, mats); r.position.set(sx * 1.05, 0, -1.66 + i * .62); g.add(r);
+  }
+  for (const sx of [-1, 1]) { const b = iBeam(kit, 6.4); b.position.set(sx * 1.9, 3.7, .2); g.add(b); }
+  for (const z of [-1.6, .2, 2.0]) {
+    for (const sx of [-1, 1]) {
+      const c = clampBlock(kit); c.position.set(sx * 1.9, 3.71, z); g.add(c);
+      const r = rod(kit, 1.22); r.position.set(sx * 1.9, 3.7, z); g.add(r);
+      for (const y of [2.6, 3.1]) { const n = nut(kit); n.position.set(sx * 1.9, y - .09, z); g.add(n); }
+    }
+    for (const y of [2.6, 3.1]) { const t = hChannel(kit, 4.2); t.position.set(-2.1, y, z); g.add(t); }
+  }
+  for (const sx of [-1, 1]) { const tr = cableTray(kit, .6, 6, 6); tr.position.set(sx * 1.05, 2.6 + W / 2, .2); g.add(tr); }
+  const fy = 3.1 + W / 2;
+  const fb = box(.42, .02, 6, M.yellow); fb.position.set(0, fy + .01, .2); g.add(fb);
+  for (const sx of [-1, 1]) { const sd = box(.02, .16, 6, M.yellow); sd.position.set(sx * .21, fy + .08, .2); g.add(sd); }
+  const wall = box(.12, 4.2, 6.6, M.wall); wall.position.set(-3.3, 2.1, .2); g.add(wall);
+  for (const z of [-1.4, 1.0]) {
+    const up = channel(kit, 3.2); up.rotation.y = Math.PI / 2; up.position.set(-3.17, .4, z); g.add(up);
+    const arm = channel(kit, .8); arm.rotation.z = -Math.PI / 2; arm.position.set(-3.1, 2.2, z); g.add(arm);
+    g.add(between(AV(-3.18, 1.75, z), AV(-2.6, 2.13, z), .04, kit.plain));
+  }
+  const wt = cableTray(kit, .5, 3.6, 4); wt.position.set(-2.72, 2.2 + W / 2, -.2); g.add(wt);
+  return { g, target: AV(-.5, 1.8, .2), dist: 14, yaw: .95, pitch: .34,
+    anchors: [AV(1.9, 3.68, .2), AV(-1.9, 3.35, -1.6), AV(1.7, 2.6, -1.6), AV(-2.85, 2.2, 1.0)] };
+}
+
+// 02 · Solar farm: two fixed-tilt tables on square-tube posts, strut rafters + rails, mid clamps
+function sceneSolar(kit, M) {
+  const g = new THREE.Group(), tilt = 25 * Math.PI / 180, run = 1.5, fh = .75;
+  const rh = fh + run * Math.tan(tilt), slope = run / Math.cos(tilt);
+  let anchors = [];
+  for (const z0 of [0, -3.4]) {
+    for (const x of [-2.4, -.8, .8, 2.4]) {
+      for (const [z, h] of [[z0 + run / 2, fh], [z0 - run / 2, rh]]) {
+        const post = box(.1, h, .1, kit.plain); post.position.set(x, h / 2, z); g.add(post);
+        const bp = box(.3, .025, .3, kit.plain); bp.position.set(x, .0125, z); g.add(bp);
+        for (const [bx, bz] of [[-.1, -.1], [.1, -.1], [-.1, .1], [.1, .1]]) { const b = bolt(kit); b.scale.setScalar(.7); b.position.set(x + bx, .04, z + bz); g.add(b); }
+      }
+      g.add(between(AV(x, .3, z0 - run / 2), AV(x, (fh + rh) / 2, z0), .05, kit.plain));
+      const cl = cleat(kit); cl.scale.setScalar(.55); cl.rotation.y = Math.PI / 2; cl.position.set(x + .06, fh - .06, z0 + run / 2); g.add(cl);
+    }
+    const deck = new THREE.Group(); deck.position.set(0, fh, z0 + run / 2); deck.rotation.x = tilt;
+    for (const x of [-2.4, -.8, .8, 2.4]) { const rf = channel(kit, slope); rf.rotation.x = -Math.PI / 2; rf.position.set(x, W / 2, 0); deck.add(rf); }
+    const rails = [-.4, -1.25];
+    for (const z of rails) { const rl = hChannel(kit, 5.8); rl.position.set(-2.9, W * 1.5, z); deck.add(rl); }
+    const py = W * 2 + .025;
+    for (let i = 0; i < 7; i++) for (const z of [-.42, -1.24]) {
+      const p = box(.78, .04, .8, [M.alu, M.alu, M.panel, M.alu, M.alu, M.alu]); p.position.set(-2.4 + i * .8, py, z); deck.add(p);
+    }
+    for (let i = 0; i < 8; i++) for (const z of rails) { const c = box(.05, .05, .1, kit.dark); c.position.set(-2.8 + i * .8, py + .03, z); deck.add(c); }
+    g.add(deck);
+    if (z0 === 0) {
+      g.updateMatrixWorld(true);
+      anchors = [AV(2.4, .03, -run / 2), AV(2.4, .95, -run / 2), deck.localToWorld(AV(.4, py + .05, -.4)), AV(-.74, fh - .06, run / 2)];
+    }
+  }
+  return { g, target: AV(0, .8, -1.5), dist: 13.5, yaw: .62, pitch: .38, anchors };
+}
+
+// 03 · Fire sprinkler: red main on beam-clamp hangers, branch lines from strut, pendent heads, riser clamp at slab
+function sceneFire(kit, M) {
+  const g = new THREE.Group();
+  for (const x of [-2, 0, 2]) { const b = iBeam(kit, 5); b.position.set(x, 3.7, 0); g.add(b); }
+  const main = pipeX(M.red, .08, 6.6); main.position.set(-.1, 3.0, 0); g.add(main);
+  for (const x of [-2, 0, 2]) {
+    const c = clampBlock(kit); c.position.set(x, 3.71, 0); g.add(c);
+    const r = rod(kit, .62); r.position.set(x, 3.7, 0); g.add(r);
+    const rg = ringX(kit, .08); rg.position.set(x, 3.0, 0); g.add(rg);
+  }
+  for (const z of [-1.3, 1.3]) {
+    const ch = hChannel(kit, 4.4); ch.position.set(-2.2, 3.63, z); g.add(ch);
+    for (const x of [-2, 0, 2]) { const c = clampBlock(kit); c.scale.setScalar(.8); c.position.set(x, 3.71, z); g.add(c); }
+  }
+  for (const x of [-1, 1]) {
+    const br = pipe(M.red, .04, 4.2); br.position.set(x, 3.0, 0); g.add(br);
+    const tee = mesh(new THREE.SphereGeometry(.1, 16, 12), M.red); tee.position.set(x, 3.0, 0); g.add(tee);
+    for (const z of [-1.3, 1.3]) {
+      const r = rod(kit, .52); r.position.set(x, 3.56, z); g.add(r);
+      const rg = ring(kit, .04); rg.position.set(x, 3.0, z); g.add(rg);
+    }
+    for (const z of [-1.75, -.65, .65, 1.75]) {
+      const d = mesh(new THREE.CylinderGeometry(.016, .02, .14, 10), M.brass); d.position.set(x, 2.89, z); g.add(d);
+      const f = mesh(new THREE.CylinderGeometry(.05, .05, .01, 16), M.brass); f.position.set(x, 2.81, z); g.add(f);
+    }
+  }
+  const riser = mesh(new THREE.CylinderGeometry(.1, .1, 3.0, 24), M.red); riser.position.set(-3.4, 1.5, 0); g.add(riser);
+  const elbow = mesh(new THREE.SphereGeometry(.12, 18, 14), M.red); elbow.position.set(-3.4, 3.0, 0); g.add(elbow);
+  const slab = box(1.8, .14, 1.8, M.slab); slab.position.set(-3.4, 1.2, 0); g.add(slab);
+  const rc = mesh(new THREE.TorusGeometry(.13, .025, 8, 28), kit.plain); rc.rotation.x = Math.PI / 2; rc.position.set(-3.4, 1.3, 0); g.add(rc);
+  const ears = box(.6, .025, .07, kit.plain); ears.position.set(-3.4, 1.285, 0); g.add(ears);
+  for (const sx of [-1, 1]) { const b = bolt(kit); b.position.set(-3.4 + sx * .25, 1.3, 0); g.add(b); }
+  return { g, target: AV(-.6, 2.2, 0), dist: 13, yaw: .72, pitch: .16,
+    anchors: [AV(0, 3.68, 0), AV(2, 3.35, 0), AV(-2, 3.0, .12), AV(-3.4, 1.32, .14)] };
+}
+
+// 04 · MEP & HVAC plant room: wall frames with cantilever arms, clamped pipes + strapped conduits, duct on trapezes
+function sceneMEP(kit, M) {
+  const g = new THREE.Group(), wz = -1.5;
+  const wall = box(7.4, 4.3, .12, M.wall); wall.position.set(-.3, 2.15, wz - .06); g.add(wall);
+  const xs = [-2.6, -.6, 1.4];
+  for (const x of xs) {
+    const up = channel(kit, 3.0); up.position.set(x, .3, wz + W / 2); g.add(up);
+    for (const y of [1.6, 2.4]) {
+      const arm = channel(kit, 1.15); arm.rotation.x = -Math.PI / 2; arm.position.set(x, y, wz + W + 1.15); g.add(arm);
+      g.add(between(AV(x, y - .45, wz + .1), AV(x, y - .07, wz + .75), .04, kit.plain));
+    }
+  }
+  const top = 2.4 + W / 2;
+  [{ z: -1.15, r: .09, m: kit.navy }, { z: -.75, r: .15, m: kit.white }, { z: -.45, r: .07, m: kit.red }].forEach(d => {
+    const p = pipeX(d.m, d.r, 5.6); p.position.set(-.5, top + d.r, d.z); g.add(p);
+    for (const x of xs) { const rg = ringX(kit, d.r); rg.position.set(x, top + d.r, d.z); g.add(rg); }
+  });
+  const low = 1.6 + W / 2;
+  for (const z of [-1.2, -1.08, -.96, -.84]) {
+    const c = pipeX(kit.rod, .035, 5.6); c.position.set(-.5, low + .035, z); g.add(c);
+    for (const x of xs) { const st = mesh(new THREE.TorusGeometry(.045, .008, 6, 14, Math.PI), kit.plain); st.rotation.y = Math.PI / 2; st.position.set(x + .1, low + .035, z); g.add(st); }
+  }
+  const dy = 3.0 + W / 2;
+  const duct = box(5.6, .6, 1.1, M.duct); duct.position.set(-.5, dy + .3, .6); g.add(duct);
+  for (let i = 0; i < 5; i++) { const f = box(.04, .66, 1.16, M.duct); f.position.set(-3.0 + i * 1.25, dy + .3, .6); g.add(f); }
+  for (const z of [-.05, 1.25]) { const b = xBeam(kit, 6.6); b.position.set(-.5, 3.95, z); g.add(b); }
+  for (const x of xs) {
+    const t = zChannel(kit, 1.5); t.position.set(x, 3.0, -.15); g.add(t);
+    for (const z of [-.05, 1.25]) {
+      const c = clampBlock(kit); c.position.set(x, 3.96, z); g.add(c);
+      const r = rod(kit, 1.06); r.position.set(x, 3.95, z); g.add(r);
+      const n = nut(kit); n.position.set(x, 2.91, z); g.add(n);
+    }
+  }
+  return { g, target: AV(-.5, 2.1, -.1), dist: 13, yaw: .32, pitch: .2,
+    anchors: [AV(1.4, 2.0, -1.2), AV(-2.6, 2.79, -.75), AV(-.6, 1.75, -1.0), AV(-2.6, 3.97, 1.25)] };
+}
+
+function initApps() {
+  const canvas = document.getElementById('fx-app-canvas');
+  if (!canvas) return;
+  const view = canvas.parentElement;
+  const hotsets = Array.from(view.querySelectorAll('.fx-hotset'));
+  const renderer = makeRenderer(canvas);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(30, 1, .1, 200);
+  const L = lights(scene); L.dir.position.set(5, 12, 8);
+  const kit = makeKit();
+  scene.environment = studioEnv(renderer);
+  scene.fog = new THREE.Fog('#ECEFF5', 17, 40);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.ShadowMaterial({ opacity: .13 }));
+  ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+  const grid = new THREE.GridHelper(60, 60, 0xffffff, 0xffffff);
+  grid.material.transparent = true; grid.material.opacity = .14; grid.material.color.set('#2E4A88'); grid.position.y = .002; scene.add(grid);
+  const M = {
+    rack: new THREE.MeshStandardMaterial({ color: '#1e2638', roughness: .6, metalness: .4 }),
+    rackFace: new THREE.MeshStandardMaterial({ map: LED_TEX, emissiveMap: LED_TEX, emissive: '#ffffff', emissiveIntensity: .9, roughness: .5, metalness: .3 }),
+    yellow: new THREE.MeshStandardMaterial({ color: '#F2C230', roughness: .5 }),
+    wall: new THREE.MeshStandardMaterial({ color: '#E3E7EE', roughness: .95 }),
+    slab: new THREE.MeshStandardMaterial({ color: '#C9CFD8', roughness: .9 }),
+    duct: new THREE.MeshStandardMaterial({ color: '#C9D0D9', metalness: .7, roughness: .33 }),
+    panel: new THREE.MeshStandardMaterial({ map: PANEL_TEX, metalness: .35, roughness: .2 }),
+    alu: new THREE.MeshStandardMaterial({ color: '#c7ccd3', metalness: .8, roughness: .3 }),
+    brass: new THREE.MeshStandardMaterial({ color: '#c9a14a', metalness: .85, roughness: .3 }),
+    red: kit.red
+  };
+  const scenes = [sceneDC, sceneSolar, sceneFire, sceneMEP].map(b => { const s = b(kit, M); s.g.visible = false; scene.add(s.g); return s; });
+
+  let W_ = 1, H_ = 1;
+  function resize() { W_ = view.clientWidth; H_ = view.clientHeight; renderer.setSize(W_, H_, false); camera.aspect = W_ / H_; camera.updateProjectionMatrix(); }
+  new ResizeObserver(resize).observe(view); resize();
+
+  const cam = { target: new THREE.Vector3(), dist: 11, yaw: .8, pitch: .3 };
+  let cur = -1, t0 = 0, userYaw = 0, userPitch = 0, drag = null, vel = 0;
+  function select(i) {
+    if (i === cur || !scenes[i]) return;
+    cur = i; t0 = performance.now(); userYaw = 0; userPitch = 0;
+    scenes.forEach((s, k) => { s.g.visible = k === i; });
+    scenes[i].g.scale.y = .001;
+    view.classList.remove('ready');
+  }
+  select((S && S.app) || 0);
+  cam.target.copy(scenes[cur].target); cam.dist = scenes[cur].dist; cam.yaw = scenes[cur].yaw; cam.pitch = scenes[cur].pitch;
+  window.addEventListener('fx:app', e => select(e.detail));
+
+  canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, yaw: userYaw, pitch: userPitch }; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const ny = drag.yaw - (e.clientX - drag.x) * .008;
+    vel = ny - userYaw; userYaw = ny;
+    userPitch = clamp(drag.pitch + (e.clientY - drag.y) * .004, -.2, .5);
+  });
+  const end = () => { drag = null; };
+  canvas.addEventListener('pointerup', end); canvas.addEventListener('pointercancel', end);
+
+  const v = new THREE.Vector3();
+  function placeHots() {
+    const s = scenes[cur], btns = hotsets[cur] ? hotsets[cur].querySelectorAll('.fx-hot') : [];
+    s.anchors.forEach((a, k) => {
+      const b = btns[k]; if (!b) return;
+      v.copy(a).project(camera);
+      b.style.left = ((v.x + 1) * 50).toFixed(2) + '%';
+      b.style.top = ((1 - v.y) * 50).toFixed(2) + '%';
+      b.classList.toggle('off', v.z > 1 || Math.abs(v.x) > 1.02 || Math.abs(v.y) > 1.02);
+    });
+    if (S && S.followTip) S.followTip();
+  }
+
+  let visible = false, last = performance.now();
+  whenVisible(view, vis => { visible = vis; });
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    if (!visible) return;
+    const s = scenes[cur];
+    if (!drag) { vel *= .94; userYaw += vel + (RM ? 0 : Math.sin(now / 5200) * dt * .08); }
+    const k = 1 - Math.pow(.02, dt);
+    cam.target.lerp(s.target, k); cam.dist = lerp(cam.dist, s.dist, k);
+    cam.yaw = lerp(cam.yaw, s.yaw + userYaw, k * 2); cam.pitch = lerp(cam.pitch, s.pitch + userPitch, k * 2);
+    const gt = clamp((now - t0) / 800);
+    s.g.scale.y = Math.max(.001, RM ? 1 : back(gt));
+    if (gt >= 1 && !view.classList.contains('ready')) view.classList.add('ready');
+    const cp = Math.cos(cam.pitch);
+    camera.position.set(cam.target.x + Math.sin(cam.yaw) * cp * cam.dist, cam.target.y + Math.sin(cam.pitch) * cam.dist, cam.target.z + Math.cos(cam.yaw) * cp * cam.dist);
+    camera.lookAt(cam.target);
+    renderer.render(scene, camera);
+    placeHots();
+  }
+  requestAnimationFrame(frame);
+}
+
+try { initStory(); } catch (e) { console.warn('[fixotech] 3D story disabled:', e); root && root.classList.add('fx-no3d'); }
+try { initConfig(); } catch (e) { console.warn('[fixotech] configurator preview disabled:', e); }
+try { initApps(); } catch (e) { console.warn('[fixotech] application scenes disabled:', e); }
+</script>
