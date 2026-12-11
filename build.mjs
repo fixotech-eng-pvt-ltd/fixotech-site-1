@@ -211,7 +211,6 @@ ${gtmBody}
   <a class="brand" href="/" aria-label="${esc(cfg.siteName)} home"><img src="/img/logo.png" alt="Fixotech Engineering Systems logo" width="482" height="102"></a>
   <nav aria-label="Main"><ul>${NAV.map(([n, u]) => `<li><a href="${u}"${urlPath.startsWith(u) && u !== '/' ? ' aria-current="page"' : ''}>${n}</a></li>`).join('')}</ul></nav>
   <a class="btn btn-sm" href="/#quote">Get a quote</a>
-  <a class="adn" href="/admin/" rel="nofollow" title="Admin login">ADN</a>
   <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 <main id="main">
@@ -255,7 +254,7 @@ ${body}
   </div>
   <div class="hft-particles" aria-hidden="true"><canvas></canvas></div>
 </footer>
-<div class="hft-copy">© Copyright ${new Date().getFullYear()} ${esc(C.legalName)} All rights reserved. <a href="/sitemap.xml">Sitemap</a> | <a href="/admin/" rel="nofollow">Login</a></div>
+<div class="hft-copy"><a class="k" href="/admin/" rel="nofollow" tabindex="-1" aria-hidden="true">©</a> Copyright ${new Date().getFullYear()} ${esc(C.legalName)} All rights reserved. <a href="/sitemap.xml">Sitemap</a></div>
 <div class="mbar"><a href="${telHref(C.phones[0])}">Call</a><a href="${WA}" rel="noopener">WhatsApp</a><a href="/#quote">Get quote</a></div>
 <script>window.FX_WA="${C.whatsapp}"</script><script src="/assets/site.js?v=${V_JS}" defer></script>${STATIC_HOST ? `<script src="/assets/updates-live.js?v=${ver('assets/updates-live.js')}" defer></script>` : ''}
 </body>

@@ -830,3 +830,6 @@ p{margin:0 0 1em}
 @media(max-width:900px){.heri-band-h,.hft-grid{grid-template-columns:1fr}.hft-acts{grid-template-columns:1fr}.sgal figure{height:200px;flex-basis:calc(var(--r)*200px)}.fstrip.tall{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.ugrid{grid-template-columns:1fr;grid-auto-rows:190px}.ugrid figure:first-child{grid-row:auto}.ugrid figure:nth-child(4){grid-column:auto}.lmq li{width:130px;height:68px}.ribbon a{padding:9px 18px 9px 10px}.sgal figure{height:170px;flex-basis:calc(var(--r)*170px)}.sgal figcaption{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ribbon-track,.lmq-track{animation:none}.ribbon{overflow-x:auto}.lmq{overflow-x:auto}}
+/* hidden admin entry: the © in the copyright line */
+.hft-copy a.k{color:inherit;text-decoration:none;cursor:text}
+@media(max-width:600px){.hdr .menu-btn{margin-left:auto}}

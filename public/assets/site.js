@@ -209,3 +209,13 @@
   fetch('/api/posts.php?n=' + (+box.dataset.livePosts || 3)).then(r => r.ok && /json/.test(r.headers.get('content-type') || '') ? r.json() : null)
     .then(j => { if (j && j.html) box.innerHTML = j.html; }).catch(() => {});
 })();
+
+/* hidden admin shortcut: type a-d-n anywhere (not inside a form field) */
+(() => {
+  let k = '';
+  addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('input,textarea,select,[contenteditable]')) return;
+    k = (k + (e.key || '').toLowerCase()).slice(-3);
+    if (k === 'adn') location.href = '/admin/';
+  });
+})();
